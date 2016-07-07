@@ -1,1 +1,1 @@
-Welcome to the ebiten wiki!
+Welcome to the Ebiten wiki!
