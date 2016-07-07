@@ -73,25 +73,77 @@ func UpdateTouchesOnIOS(phase int, ptr int64, x, y int) {
 Use `gomobile bind`, generate an aar file and import this to your Android Studio project as an external aar file. Here is the example command to build the module.
 
 ```sh
-:; gomobile bind -target android -javapkg com.example.yourgame -o /path/to/android/studio/project/mobile.aar github.com/yourname/yourgame/mobile
+:; gomobile bind -target android -javapkg com.example.yourgame.go -o /path/to/android/studio/project/mobile.aar github.com/yourname/yourgame/mobile
 ```
 
-## Implement a class inheriting GLSurfaceView
+## Implement Java classes
 
-The below implementation implements a GLSurfaceView class. When the view's `onLayout` is called, the size of view is calculated and the game starts if the game doesn't start yet.
+The below implementation implements a GLSurfaceView class and its Renderer class. When the view's `onLayout` is called, the size of view is calculated and the game starts if the game doesn't start yet.
 
 For an actual example, see [go-inovation's EbitenGLSurfaceView.java](https://github.com/hajimehoshi/go-inovation/blob/master/mobile/android/app/src/main/java/com/hajimehoshi/goinovation/EbitenGLSurfaceView.java).
 
 ```java
-// ...
-import com.example.yourgame
-// ...
+package com.example.yourgame;
+
+import android.content.Context;
+import android.opengl.GLSurfaceView;
+import android.util.Log;
+import android.util.AttributeSet;
+import android.view.MotionEvent;
+import android.view.View;
+
+import javax.microedition.khronos.egl.EGLConfig;
+import javax.microedition.khronos.opengles.GL10;
+
+import com.example.yourgame.go.Yourgame;
 
 public class EbitenGLSurfaceView extends GLSurfaceView {
 
-    // ...
+    private class EbitenRenderer implements Renderer {
+
+        private boolean mErrored;
+
+        @Override
+        public void onDrawFrame(GL10 gl) {
+            if (mErrored) {
+                return;
+            }
+            try {
+                // onDrawFrame is called every frame.
+                // Let's call your game's Update.
+                Yourgame.Update();
+            } catch (Exception e) {
+                Log.e("Go Error", e.toString());
+                mErrored = true;
+            }
+        }
+
+        @Override
+        public void onSurfaceCreated(GL10 gl, EGLConfig config) {
+        }
+
+        @Override
+        public void onSurfaceChanged(GL10 gl, int width, int height) {
+        }
+    }
 
     private double mDeviceScale = 0.0;
+
+    public EbitenGLSurfaceView(Context context) {
+        super(context);
+        initialize();
+    }
+
+    public EbitenGLSurfaceView(Context context, AttributeSet attrs) {
+        super(context, attrs);
+        initialize();
+    }
+
+    private void initialize() {
+        setEGLContextClientVersion(2);
+        setEGLConfigChooser(8, 8, 8, 8, 0, 0);
+        setRenderer(new EbitenRenderer());
+    }
 
     // pxToDp converts an value in pixels to dp.
     // Note that Ebiten's mobile.Start accepts size value in dp.
@@ -118,61 +170,15 @@ public class EbitenGLSurfaceView extends GLSurfaceView {
         getLayoutParams().width = (int)(Yourgame.ScreenWidth * scaleInPx);
         getLayoutParams().height = (int)(Yourgame.ScreenHeight * scaleInPx);
         try {
-            // onLayout might be called multiple times. Don't call Start if the game is already running.
             if (!Yourgame.IsRunning()) {
-                // Be careful that Ebiten accepts the scale in dp, not in px.
                 Yourgame.Start(pxToDp(scaleInPx));
             }
         } catch (Exception e) {
             Log.e("Go Error", e.toString());
         }
+        // If you want to center this view, you can set `android:layout_centerHorizontal="true"` and
+        // `android:layout_centerVertical="true"` in the layout XML.
     }
-}
-```
-
-If you want to center this view, you can set `android:layout_centerHorizontal="true"` and `android:layout_centerVertical="true"` in the layout XML.
-
-## Implement a class implementing Renderer
-
-Implement a Renderer class to use for the GLSurfaceView class defined below.
-
-For an actual example, see [go-inovation's EbitenGLSurfaceView.java](https://github.com/hajimehoshi/go-inovation/blob/master/mobile/android/app/src/main/java/com/hajimehoshi/goinovation/EbitenGLSurfaceView.java).
-
-```java
-private class EbitenRenderer implements Renderer {
-
-    private boolean mErrored;
-
-    @Override
-    public void onDrawFrame(GL10 gl) {
-        if (mErrored) {
-            return;
-        }
-        try {
-            // onDrawFrame is called every frame.
-            // Let's call your game's Update.
-            Yourgame.Update();
-        } catch (Exception e) {
-            Log.e("Go Error", e.toString());
-            mErrored = true;
-        }
-    }
-
-    // ...
-
-}
-```
-
-## Dispatch touch events
-
-Call `mobile.UpdateTouchesOnAndroid` via your exported function.
-
-For an actual example, see [go-inovation's EbitenGLSurfaceView.java](https://github.com/hajimehoshi/go-inovation/blob/master/mobile/android/app/src/main/java/com/hajimehoshi/goinovation/EbitenGLSurfaceView.java).
-
-```java
-public class EbitenGLSurfaceView extends GLSurfaceView {
-
-    // ...
 
     @Override
     public boolean onTouchEvent(MotionEvent e) {
@@ -180,10 +186,13 @@ public class EbitenGLSurfaceView extends GLSurfaceView {
             int id = e.getPointerId(i);
             int x = (int)e.getX(i);
             int y = (int)e.getY(i);
+            // Call `mobile.UpdateTouchesOnAndroid` via your exported function.
             // The position is in dp.
-            Inovation.UpdateTouchesOnAndroid(e.getActionMasked(), id, (int)pxToDp(x), (int)pxToDp(y));
+            Yourgame.UpdateTouchesOnAndroid(e.getActionMasked(), id, (int)pxToDp(x), (int)pxToDp(y));
         }
         return true;
     }
 }
 ```
+
+
