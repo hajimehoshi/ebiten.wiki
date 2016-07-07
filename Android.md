@@ -180,6 +180,7 @@ public class EbitenGLSurfaceView extends GLSurfaceView {
             int id = e.getPointerId(i);
             int x = (int)e.getX(i);
             int y = (int)e.getY(i);
+            // The position is in dp.
             Inovation.UpdateTouchesOnAndroid(e.getActionMasked(), id, (int)pxToDp(x), (int)pxToDp(y));
         }
         return true;
