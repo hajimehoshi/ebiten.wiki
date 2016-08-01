@@ -21,6 +21,14 @@ The below implementation implements a GLKView class and its Renderer class. When
 For an actual example, see [go-inovation's ViewController.m](https://github.com/hajimehoshi/go-inovation/blob/master/mobile/ios/goinovation/ViewController.m).
 
 ```objective-c
+#import <UIKit/UIKit.h>
+#import <GLKit/GLkit.h>
+
+@interface ViewController : UIViewController <GLKViewDelegate>
+@end
+```
+
+```objective-c
 #import "ViewController.h"
 
 #import "Mobile/Mobile.h"
