@@ -1,0 +1,14 @@
+Compile your game with [GopherJS](http://www.gopherjs.org/):
+
+```sh
+:; gopherjs build -o yourgame.js path/to/yourgame
+```
+
+Then, open the below HTML on your HTTP server:
+
+```html
+<!DOCTYPE html>
+<script src="yourgame.js"></script>
+```
+
+NOTE: `file://` URL may not work with Ebiten. Execute your game on a HTTP server.
