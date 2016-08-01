@@ -1,3 +1,5 @@
+See [[Installation]].
+
 Compile your game with [GopherJS](http://www.gopherjs.org/):
 
 ```sh
