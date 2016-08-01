@@ -1,4 +1,4 @@
-The list of works that use Ebiten (authors' names' alphabetical order).
+The list of works that use Ebiten (author names' alphabetical order).
 
 - [Inovation 2007 (いのべーしょん 2007)](https://github.com/hajimehoshi/go-inovation) by Hajime Hoshi
 - [AwakEngine](https://github.com/DrJosh9000/awakengine) by Josh Deprez
