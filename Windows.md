@@ -1,0 +1,1 @@
+Compilation requires a C compiler like GCC to compile third party libaries used by Ebiten. You would need [MinGW](http://www.mingw.org/) on Windows.
