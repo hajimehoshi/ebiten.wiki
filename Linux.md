@@ -1,3 +1,5 @@
+See [[installation]].
+
 Before installing Ebiten, you might need these libraries:
 
 * libglu1-mesa-dev
