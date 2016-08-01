@@ -1,6 +1,6 @@
 Welcome to the Ebiten wiki!
 
-# How to build
+# How to install
 - [[Windows]]
 - [[Mac OS X]]
 - [[Linux]]
