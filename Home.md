@@ -1,10 +1,10 @@
 Welcome to the Ebiten wiki!
 
-# How to install
 - [[Installation]] (common instruction)
 - [[Windows]]
 - [[Mac OS X]]
 - [[Linux]]
+- [[Web Browsers]]
 - [[Mobile]]
   - [[Android]]
   - [[iOS]]
