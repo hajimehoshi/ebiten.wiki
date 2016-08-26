@@ -5,8 +5,9 @@ Welcome to the Ebiten wiki!
 - [[Windows]]
 - [[Mac OS X]]
 - [[Linux]]
-- [[Android]]
-- [[iOS]]
+- [[Mobile]]
+  - [[Android]]
+  - [[iOS]]
 
 # Change Log
 
