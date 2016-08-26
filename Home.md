@@ -6,3 +6,7 @@ Welcome to the Ebiten wiki!
 - [[Linux]]
 - [[Android]]
 - [[iOS]]
+
+# Change Log
+
+See https://github.com/hajimehoshi/ebiten/releases
