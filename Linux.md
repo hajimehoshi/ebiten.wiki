@@ -8,6 +8,6 @@ Before installing Ebiten, you might need these libraries:
 * libxcursor-dev
 * libxinerama-dev
 * libxi-dev
-* libopenal-dev (if you use audio package)
+* libopenal-dev
 
 Ebiten is tested on Ubuntu Linux x64.
