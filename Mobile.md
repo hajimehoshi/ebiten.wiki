@@ -4,7 +4,7 @@ Ebiten game can be built for Android and iOS by using [`gomobile bind`](https://
 
 [Inovation 2007](https://github.com/hajimehoshi/go-inovation) is an actual Android/iOS game using Ebiten. This application has been released in [Play Store](https://play.google.com/store/apps/details?id=com.hajimehoshi.goinovation) and [Apple Store](https://itunes.apple.com/us/app/id1132624266).
 
-# How to build an Android application
+# How to build an application
 
 ## Create a package for mobiles
 
