@@ -14,3 +14,5 @@ Then, open the below HTML on your HTTP server:
 ```
 
 NOTE: `file://` URL may not work with Ebiten. Execute your game on a HTTP server.
+
+If you want to embed your game into your web page, using iframe is strongly recommended.
