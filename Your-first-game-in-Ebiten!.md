@@ -1,6 +1,6 @@
 # What is Ebiten?
 
-[Ebiten（海老天）](https://github.com/hajimehoshi/ebiten) is a 8-bit game library written in Golang, and you might wondering what is "海老天", Hmm.. it's actually fried shrimp in Japanese 🍤.
+[Ebiten (海老天)](https://github.com/hajimehoshi/ebiten) is a 8-bit game library written in Golang, and you might wondering what is "海老天", Hmm.. it's actually shrimp of Tempura (≒ fried shrimp) in Japanese 🍤.
 
 ![](http://i.imgur.com/NPbjFJp.png)
 
@@ -39,7 +39,7 @@ import (
 
 ## Screen update and display
 
-Anything in the game is **always been updating**(or refreshing), sometimes you can heard people talked about FPS, it means **frames per second**, we would have to **clean the previous screen** and **refresh the screen** each time **we move an element**, so **the element won't leave a long track** on the screen like a snake 🐍.
+Anything in the game is **always being updating** (or refreshing), sometimes you can heard people talked about FPS, it means **frames per second**, we would have to **clean the previous screen** and **refresh the screen** each time **we move an element**, so **the element won't leave a long track** on the screen like a snake 🐍.
 
 If we want to display a text on the screen, **it will be disappeared before we see it**, Why? Because we didn't **keep it on the screen**, to do this, we'll need to call a `update()` function **per frame**, then put our code inside of the function, so the text will keep on the screen.
 
