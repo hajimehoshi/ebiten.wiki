@@ -17,7 +17,7 @@ See https://github.com/hajimehoshi/ebiten/releases
 
 # Tutorials
 
-1. [Your first game in Ebiten!](Your-first-game-in-Ebiten!)
+1. [Your first game in Ebiten](Your-first-game-in-Ebiten)
 
     _A simple "Hello, world!" example._
 
