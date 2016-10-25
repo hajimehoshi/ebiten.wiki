@@ -39,9 +39,9 @@ import (
 
 ## Screen update and display
 
-Anything in the game is **always being updating** (or refreshing). Sometimes you can hear people talking about FPS, which means **frames per second**. We would have to **clean the previous screen** and **refresh the screen** each time **we move an element**, so **the element won't leave a long track** on the screen like a snake 🐍.
+Anything in the game is always being updating (or refreshing). Sometimes you can hear people talking about FPS, which means **frames per second**. We would have to clean the previous screen and refresh the screen each time when we move an element like an image, so the element won't leave a long track on the screen like a snake 🐍.
 
-If we want to display a text on the screen, **it will be disappeared before we see it**. Why? Because we don't **keep it on the screen** to do this, we'll need to call a `update()` function **per frame**, then put our code inside of the function, so the text will keep on the screen.
+If we want to display a text on the screen, it will be disappeared before we see it. Why? Because we don't keep it on the screen to do this, we'll need to call a `update()` function per frame*, then put our code inside of the function, so the text will keep on the screen.
 
 To display a text, we can use `ebitenutil.DebugPrint(image, text)`, which is a function for **displaying a debug information**, but we can also use it to display a text.
 
@@ -53,7 +53,7 @@ func update(screen *ebiten.Image) error {
 }
 ```
 
-`screen *ebiten.Image` is **the main canvas in Ebiten** (you can think it as the **main layer of the screen**), and we are going to use `ebitenutil.DebugPrint` to print a `Our first game in Ebiten!` text on our screen.
+`screen *ebiten.Image` is the main canvas in Ebiten (you can think it as **the main layer of the screen**), and we are going to use `ebitenutil.DebugPrint` to print a `Our first game in Ebiten!` text on our screen.
 
 But hey! It's not done yet, because **you'll need to tell Ebiten to run your `update()` function per frame**.
 
@@ -74,7 +74,7 @@ func main() {
 }
 ```
 
-This will generate a **320x240 game window** and **it will be scaled twice larger** (so it's actually a 640x480 window), and the window **will be titled as `Hello world!`**.
+This will generate a 320x240 game window and it will be scaled twice larger (so it's actually a 640x480 window), and the window will be titled as `Hello world!`.
 
 # Review
 
