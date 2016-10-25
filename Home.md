@@ -14,3 +14,13 @@ Welcome to the Ebiten wiki!
 # Change Log
 
 See https://github.com/hajimehoshi/ebiten/releases
+
+# Tutorial
+
+1. [Your first game in Ebiten!](Your-first-game-in-Ebiten!)
+
+    _A simple "Hello, world!" example._
+
+2. Screen, colors and squares. (WIP)
+
+    _Create some squares and paint your screen with the colors!_
