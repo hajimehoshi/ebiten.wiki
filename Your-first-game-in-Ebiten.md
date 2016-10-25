@@ -62,7 +62,7 @@ It's time to configure Ebiten through `ebiten.Run(update, width, height, scale, 
 * `scale` is the value that will scale your game window, for example if you set it as `2` and draw a `16x16` canvas on the screen it'll be rendered as 32x32 (twice larger).
 * `title` is the title of the game window.
 
-So what are we waiting for? Let's write the following code **in your `main()` function**!
+So what are we waiting for? Let's write the following code in your `main()` function!
 
 ```go
 func main() {
