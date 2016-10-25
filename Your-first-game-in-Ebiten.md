@@ -55,7 +55,7 @@ func update(screen *ebiten.Image) error {
 
 `screen *ebiten.Image` is the main canvas in Ebiten (you can think it as the main layer of the screen), and we are going to use `ebitenutil.DebugPrint` to print a `Our first game in Ebiten!` text on our screen.
 
-But hey! It's not done yet, because **you'll need to tell Ebiten to run your `update()` function per frame**.
+But hey! It's not done yet, because **you'll need to tell Ebiten to run your `update()` function per frame.
 
 ## Initialize Ebiten
 
