@@ -43,7 +43,7 @@ Anything in the game is always being updating (or refreshing). Sometimes you can
 
 If we want to display a text on the screen, it will be disappeared before we see it. Why? Because we don't keep it on the screen to do this, we'll need to call a `update()` function per frame*, then put our code inside of the function, so the text will keep on the screen.
 
-To display a text, we can use `ebitenutil.DebugPrint(image, text)`, which is a function for **displaying a debug information**, but we can also use it to display a text.
+To display a text, we can use `ebitenutil.DebugPrint(image, text)`, which is a function for displaying a debug information, but we can also use it to display a text.
 
 ```go
 func update(screen *ebiten.Image) error {
@@ -53,16 +53,16 @@ func update(screen *ebiten.Image) error {
 }
 ```
 
-`screen *ebiten.Image` is the main canvas in Ebiten (you can think it as **the main layer of the screen**), and we are going to use `ebitenutil.DebugPrint` to print a `Our first game in Ebiten!` text on our screen.
+`screen *ebiten.Image` is the main canvas in Ebiten (you can think it as the main layer of the screen), and we are going to use `ebitenutil.DebugPrint` to print a `Our first game in Ebiten!` text on our screen.
 
 But hey! It's not done yet, because **you'll need to tell Ebiten to run your `update()` function per frame**.
 
 ## Initialize Ebiten
 
-It's time to configure Ebiten through `ebiten.Run(update, width, height, scale, title)`. This tells **which function to loop**, what title of our game is, and the size of the window.
+It's time to configure Ebiten through `ebiten.Run(update, width, height, scale, title)`. This tells which function to loop, what title of our game is, and the size of the window.
 
-* `update` is the parameter that you would need to pass a function which will **always be called at the each of the frame**, and yes! **We will pass our `update()` function though here**.
-* `width` and `height` are the **width** and the **height** of the game window.
+* `update` is the parameter that you would need to pass a function which will always be called at the each of the frame, and yes! We will pass our `update()` function though here.
+* `width` and `height` are the width and the height of the game window.
 * `scale` is the value that will scale your game window, for example if you set it as `2` and draw a `16x16` canvas on the screen it'll be rendered as 32x32 (twice larger).
 * `title` is the title of the game window.
 
@@ -100,7 +100,7 @@ func main() {
 
 # Run
 
-Your first game with Ebiten written in Go is quietly done! Now execute it though the following command in **your terminal**.
+Your first game with Ebiten written in Go is quietly done! Now execute it though the following command in your terminal.
 
 ```bash
 :; go run ./main.go
