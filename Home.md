@@ -11,11 +11,11 @@ Welcome to the Ebiten wiki!
   - [[Android]]
   - [[iOS]]
 
-# Change Log
+# Changelog
 
 See https://github.com/hajimehoshi/ebiten/releases
 
-# Tutorial
+# Tutorials
 
 1. [Your first game in Ebiten!](Your-first-game-in-Ebiten!)
 
