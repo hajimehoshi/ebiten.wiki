@@ -41,7 +41,7 @@ import (
 
 Anything in the game is always being updating (or refreshing). Sometimes you can hear people talking about FPS, which means **frames per second**. We would have to clean the previous screen and refresh the screen each time when we move an element like an image, so the element won't leave a long track on the screen like a snake 🐍.
 
-If we want to display a text on the screen, it will be disappeared before we see it. Why? Because we don't keep it on the screen to do this, we'll need to call a `update()` function per frame*, then put our code inside of the function, so the text will keep on the screen.
+If we want to display a text on the screen, it will be disappeared before we see it. Why? Because we don't keep it on the screen to do this, we'll need to call `update()` function per frame, then put our code inside of the function, so the text will keep on the screen.
 
 To display a text, we can use `ebitenutil.DebugPrint(image, text)`, which is a function for displaying a debug information, but we can also use it to display a text.
 
