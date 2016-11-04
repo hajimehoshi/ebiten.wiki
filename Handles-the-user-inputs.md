@@ -22,9 +22,9 @@ func main() {
 
 # Keyboard inputs
 
-Ebiten **has defined a lot of the buttons for you to use**, almost **all of the keyboard buttons**, and the **three buttons of the mouse** (*left*, *right*, *middle* button), and the **fifteen buttons on the gamepad**, they can be found [in the documentation](https://godoc.org/github.com/hajimehoshi/ebiten#pkg-constants).
+Ebiten has defined a lot of the buttons for you to use, almost all of the keyboard buttons, and the three buttons of the mouse (left, right, and middle button), and the fifteen buttons on the gamepad, they can be found [in the documentation](https://godoc.org/github.com/hajimehoshi/ebiten#pkg-constants).
 
-The following example will only used the **UP**, **DOWN**, **LEFT**, and the **RIGHT** arrow buttons on the keyboard, remember! you can always find **the other keys in the documentation which is mentioned above**.
+The following example will only used the UP, DOWN, LEFT, and the RIGHT arrow buttons on the keyboard, remember! you can always find the other keys in the documentation which is mentioned above.
 
 ```go
 ebiten.KeyUp,   // Up
@@ -35,9 +35,9 @@ ebiten.KeyRight // Right
 
 ## Detect the buttons
 
-Now you knew what buttons can Ebiten handle, so what should we do next is to **check if a button has been pressed or not**, Ebiten provides the `ebiten.IsKeyPressed(key Key)` function for the detection, the `key` parameter accepts the button which we mentioned above, for example `ebiten.KeyUp` is mapping to the "up arrow key" on the keyboard, the function returns `true` when **the button has been pressed**.
+Now you knew what buttons can Ebiten handle, so what should we do next is to check if a button has been pressed or not, Ebiten provides the `ebiten.IsKeyPressed(key Key)` function for the detection, the `key` parameter accepts the button which we mentioned above, for example `ebiten.KeyUp` is mapping to the "up arrow key" on the keyboard, the function returns `true` when the button has been pressed.
 
-Rewrite your **`update()` function**, and we'll use the `DebugPrint()` function to print the texts **when some of the buttons are pressed**.
+Rewrite your `update()` function, and we'll use the `DebugPrint()` function to print the texts when some of the buttons are pressed.
 
 ```go
 func update(screen *ebiten.Image) error {
@@ -61,13 +61,13 @@ func update(screen *ebiten.Image) error {
 }
 ```
 
-By the way, we used `\n` in our example, That's called **new line symbol**, it prevents the texts being stack in the same line. Save the file, and run your game, then press the arrow keys on your keyboard to see if any changes.
+By the way, we used `\n` in our example, That's called new line symbol, it prevents the texts being stack in the same line. Save the file, and run your game, then press the arrow keys on your keyboard to see if any changes.
 
 ![](http://i.imgur.com/igVYeA2.png)
 
 # Mouse inputs
 
-Ebiten also provides the detection of the three buttons of the mouse for you to use. The function for detecting the mouse input is **a little different with the keyboard one**, but **the usage is quietly the same**, you'll see it in the following example. 
+Ebiten also provides the detection of the three buttons of the mouse for you to use. The function for detecting the mouse input is a little different with the keyboard one, but the usage is quietly the same, you'll see it in the following example. 
 
 ```go
 ebiten.MouseButtonLeft,  // Left button of the mouse
@@ -75,7 +75,7 @@ ebiten.MouseButtonRight, // Right button of the mouse
 ebiten.MouseButtonMiddle // Middle button of the mouse
 ```
 
-And rewrite your `update()` function again, what should be noticed is that **we've replaced the `IsKeyPressed()` function to `IsMouseButtonPressed()`** function this time.
+And rewrite your `update()` function again, what should be noticed is that we've replaced the `IsKeyPressed()` function to `IsMouseButtonPressed()` function this time.
 
 ```go
 func update(screen *ebiten.Image) error {
@@ -103,7 +103,7 @@ Execute your game, and try to press the mouse button.
 
 Sometimes you will want to get the position of the cursor in the game, The implementation would be very simple with Ebiten, you can use `ebiten.CursorPosition()` function which returns the `x, y` position of the cursor.
 
-**You will need to import the `fmt` package** for the example by replacing your `import` section to this:
+You will need to import the `fmt` package for the example by replacing your `import` section to this:
 
 ```go
 import (
@@ -139,13 +139,13 @@ If you own a PlayStation 3 controller... congratulations! You can now connect it
 
 ## Key maps
 
-What should be noticed is that **the key maps might be different** based on the **controllers**, **browsers** and the **platforms**. 
+What should be noticed is that the key maps might be different based on the controllers, browsers and the platforms. 
 
-And here's the key map with the PlayStation 3 controller on **Firefox** and **macOS native**.
+And here's the key map with the PlayStation 3 controller on Firefox and macOS native.
 
 ![](http://i.imgur.com/NQ9enHJ.png)
 
-With **Chrome**:
+With Chrome:
 
 ![](http://i.imgur.com/ANyqjT9.png)
 
@@ -153,7 +153,7 @@ I would highly recommend you to make a custom configuration for the players to c
 
 ## Controller example
 
-Let's handle the arrow buttons on the controller **based on the Chrome key map** with Ebiten. Here're the keys that will be used later:
+Let's handle the arrow buttons on the controller based on the Chrome key map with Ebiten. Here're the keys that will be used later:
 
 ```go
 ebiten.GamepadButton12, // Up button
@@ -187,7 +187,7 @@ func update(screen *ebiten.Image) error {
 }
 ```
 
-Now run your game and try with **the arrow keys on your controller**.
+Now run your game and try with the arrow keys on your controller.
 
 ![](http://i.imgur.com/BbzejDz.png)
 
@@ -197,7 +197,7 @@ You can even handle the axis (Which look like two *mushrooms*) of the controller
 
 ![](http://i.imgur.com/Jg1aAcy.png)
 
-We'll use `ebiten.GamepadAxis(0, axis int)` function to get the values of the axis, for example, based on the key map above, `ebiten.GamepadAxis(0, 0)` returns **the horizontal value** of the **left axis**.
+We'll use `ebiten.GamepadAxis(0, axis int)` function to get the values of the axis, for example, based on the key map above, `ebiten.GamepadAxis(0, 0)` returns the horizontal value of the left axis.
 
 To be more clearly, `GamepadAxis()` returns the floating points with the base value `0.0`, it will be `1.0` when the axis reached the end of a direction, and if you push it to the end of the another direction, it'll be `-1.0` instead.
 
