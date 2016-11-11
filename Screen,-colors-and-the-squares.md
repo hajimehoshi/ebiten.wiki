@@ -94,7 +94,7 @@ Like we said before, the squares were just images, You can create a new image by
 * `height` is the height of the new image with the pixels.
 * `filter` is the filter for rendering the image, we won't use it at this chapter, so just do what we do and it'll be okay.
 
-In the following example, we'll create an 16x16 image, it will look like a common square, and the image will be saved into the `square` variable, so we can use it later, it's not matter about how you named the variables, just remember you can only name the variables with alphanumeric.
+In the following example, we'll create an 16x16 image, it will look like a common square, and the image will be saved into the `square` variable, so we can use it later.
 
 ```go
 // Create an 16x16 image
