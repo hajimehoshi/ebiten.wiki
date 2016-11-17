@@ -6,7 +6,7 @@ Unfortunately, Go available from `apt-get` is too old. CHIP's architecture is AR
 
 # Install dependencies
 
-Besides `git` and `gcc`, let's install dependencies. See [[Ebiten installation document on Linux]].
+Besides `git` and `gcc`, let's install dependencies. See [Linux] page.
 
 # Install Ebiten
 
