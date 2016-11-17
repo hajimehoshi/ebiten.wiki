@@ -10,6 +10,7 @@ Welcome to the Ebiten wiki!
 - [[Mobile]]
   - [[Android]]
   - [[iOS]]
+- [[PocketCHIP]] (experimental)
 
 # Changelog
 
