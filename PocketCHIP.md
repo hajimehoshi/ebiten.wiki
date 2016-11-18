@@ -2,7 +2,7 @@
 
 # Install 3D Accelerator
 
-See [https://bbs.nextthing.co/t/c-h-i-p-pocketc-h-i-p-in-stock-for-the-holidays-3d-acceleration-alpha/11108](). Install this Chrome app and install the accelerator. (Note I have not tested this yet)
+See [https://bbs.nextthing.co/t/c-h-i-p-pocketc-h-i-p-in-stock-for-the-holidays-3d-acceleration-alpha/11108](). Install this Chrome app and install the accelerator.
 
 # Install Go
 
@@ -19,3 +19,12 @@ Besides `git` and `gcc`, let's install dependencies. See [[Linux]] page.
 It takes about 5 minutes or so. Please be patient.
 
 (TBD)
+
+# Error (2016-11-19)
+
+```
+libGL error: MESA-LOADER: malformed or no PCI ID
+libGL error: unable to load driver: sun4i-drm_dri.so
+libGL error: driver pointer missing
+libGL error: failed to load driver: sun4i-drm
+```
