@@ -11,3 +11,7 @@ Before installing Ebiten, you might need these libraries:
 * libopenal-dev
 
 Ebiten is tested on Ubuntu Linux x64.
+
+If you wish to install Ebiten on Fedora you need to get dependencies equivalent to those above, if you don't have them already:
+
+` $ sudo dnf install mesa-libGLU-devel mesa-libGLES-devel libXrandr-devel libXcursor-devel libXinerama-devel libXi-devel openal-soft-devel`
