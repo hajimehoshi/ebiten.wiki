@@ -1,4 +1,4 @@
-The list of works that use Ebiten (author names' alphabetical order).
+The list of works that use Ebiten (author names' alphabetical order). Feel free to add games to this list!
 
 - [Inovation 2007 (いのべーしょん 2007)](https://github.com/hajimehoshi/go-inovation) by Hajime Hoshi
 - [ebiten_stg](https://github.com/ikuo0/ebiten_stg) by ikuo0
