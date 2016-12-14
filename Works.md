@@ -7,4 +7,4 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Conway's Game of Life](https://github.com/martinlindhe/gol) by Martin Lindhe
 - [Maze](https://github.com/peterhellberg/maze) by Peter Hellberg
 - [Plasma](https://github.com/peterhellberg/plasma) by Peter Hellberg
-
+- [gogosnek](https://github.com/mckinnsb/gogosnek) by Stew Mckinney
