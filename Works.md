@@ -1,5 +1,6 @@
 The list of works that use Ebiten (author names' alphabetical order). Feel free to add games to this list!
 
+- [le_grand_soir](https://github.com/pbailhache/le_grand_soir) by Bailhache Pierre
 - [Inovation 2007 (いのべーしょん 2007)](https://github.com/hajimehoshi/go-inovation) by Hajime Hoshi
 - [ebiten_stg](https://github.com/ikuo0/game) by ikuo0
 - [AwakEngine](https://github.com/DrJosh9000/awakengine) by Josh Deprez
