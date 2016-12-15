@@ -16,6 +16,10 @@ Welcome to the Ebiten wiki!
 
 See https://github.com/hajimehoshi/ebiten/releases
 
+# Works
+
+[[Works]]
+
 # Tutorials
 
 1. [Your first game in Ebiten](Your-first-game-in-Ebiten)
