@@ -1,7 +1,6 @@
 The list of works that use Ebiten (author names' alphabetical order). Feel free to add games to this list!
 
 - [le_grand_soir](https://github.com/pbailhache/le_grand_soir) by Bailhache Pierre
-- [Go Chip 8 Emulator](https://github.com/cfajardo/go-chip8) by Christophe Fajardo
 - [Inovation 2007 (いの べーしょん 2007)](https://github.com/hajimehoshi/go-inovation) by Hajime Hoshi
 - [Switches](https://github.com/hajimehoshi/switches) by Hajime Hoshi
 - [ebiten_stg](https://github.com/ikuo0/game) by ikuo0
