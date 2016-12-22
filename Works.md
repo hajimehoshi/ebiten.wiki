@@ -5,6 +5,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Switches](https://github.com/hajimehoshi/switches) by Hajime Hoshi
 - [ebiten_stg](https://github.com/ikuo0/game) by ikuo0
 - [AwakEngine](https://github.com/DrJosh9000/awakengine) by Josh Deprez
+- [zbubble](https://github.com/kostspielig/zbubble) by kostspielig
 - [Wired Logic](https://github.com/martinkirsche/wired-logic) by Martin Kirsche
 - [Conway's Game of Life](https://github.com/martinlindhe/gol) by Martin Lindhe
 - [Maze](https://github.com/peterhellberg/maze) by Peter Hellberg
