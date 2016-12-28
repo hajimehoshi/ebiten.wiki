@@ -17,6 +17,7 @@ func update(screen *ebiten.Image) error {
 
 func main() {
     if err := ebiten.Run(update, 320, 240, 2, "Hello world!"); err != nil {
+        panic(err)
     }
 }
 ```
