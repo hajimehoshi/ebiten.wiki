@@ -30,6 +30,6 @@ See https://github.com/hajimehoshi/ebiten/releases
 
     _Create some squares and paint your screen with the colors!_
 
-3. [[Tutorial:Handles-the-user-inputs]]
+3. [[Tutorial:Handle-the-user-inputs]]
 
    _See how to handles the keyboard, mouse and the gamepad inputs._
