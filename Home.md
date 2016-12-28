@@ -26,7 +26,7 @@ See https://github.com/hajimehoshi/ebiten/releases
 
     _A simple "Hello, world!" example._
 
-2. [[Tutorial:Screen,-colors-and-the-squares]]
+2. [[Tutorial:Screen,-colors-and-squares]]
 
     _Create some squares and paint your screen with the colors!_
 
