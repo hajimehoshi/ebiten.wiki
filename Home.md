@@ -22,14 +22,14 @@ See https://github.com/hajimehoshi/ebiten/releases
 
 # Tutorials
 
-1. [Your first game in Ebiten](Your-first-game-in-Ebiten)
+1. [Tutorial:Your first game in Ebiten](Your-first-game-in-Ebiten)
 
     _A simple "Hello, world!" example._
 
-2. [Screen, colors and squares](Screen,-colors-and-the-squares) 
+2. [Tutorial:Screen, colors and squares](Screen,-colors-and-the-squares) 
 
     _Create some squares and paint your screen with the colors!_
 
-3. [Handles the user inputs](Handles-the-user-inputs)
+3. [Tutorial:Handles the user inputs](Handles-the-user-inputs)
 
    _See how to handles the keyboard, mouse and the gamepad inputs._
