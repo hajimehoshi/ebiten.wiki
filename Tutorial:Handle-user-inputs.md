@@ -11,7 +11,9 @@ import (
 )
 
 func update(screen *ebiten.Image) error {
-    ebitenutil.DebugPrint(screen, "Our first game in Ebiten!")
+    if err := ebitenutil.DebugPrint(screen, "Our first game in Ebiten!"); err != nil {
+        return err
+    }
     return nil
 }
 
@@ -170,19 +172,27 @@ And then change your `update()` function to the following code:
 func update(screen *ebiten.Image) error {
     // When the gamepad "up button" is pressed ...
     if ebiten.IsGamepadButtonPressed(0, ebiten.GamepadButton12) {
-        ebitenutil.DebugPrint(screen, "You're pressing the 'UP' gamepad button.")
+        if err := ebitenutil.DebugPrint(screen, "You're pressing the 'UP' gamepad button."); err != nil {
+            return err
+        }
     }
     // When the gamepad "down button" is pressed ...
     if ebiten.IsGamepadButtonPressed(0, ebiten.GamepadButton13) {
-        ebitenutil.DebugPrint(screen, "\nYou're pressing the 'DOWN' gamepad button.")
+        if err := ebitenutil.DebugPrint(screen, "\nYou're pressing the 'DOWN' gamepad button."); err != nil {
+            return err
+        }
     }
     // When the gamepad "left button" is pressed ...
     if ebiten.IsGamepadButtonPressed(0, ebiten.GamepadButton14) {
-        ebitenutil.DebugPrint(screen, "\n\nYou're pressing the 'LEFT' gamepad button.")
+        if err := ebitenutil.DebugPrint(screen, "\n\nYou're pressing the 'LEFT' gamepad button."); err != nil {
+            return err
+        }
     }
     // When the gamepad "right button" is pressed ...
     if ebiten.IsGamepadButtonPressed(0, ebiten.GamepadButton15) {
-        ebitenutil.DebugPrint(screen, "\n\n\nYou're pressing the 'RIGHT' gamepad button.")
+        if err := ebitenutil.DebugPrint(screen, "\n\n\nYou're pressing the 'RIGHT' gamepad button."); err != nil {
+            return err
+        }
     }
 
     return nil
@@ -213,12 +223,16 @@ func update(screen *ebiten.Image) error {
         ebiten.GamepadAxis(0, 2), // 2：The horizontal value of the right axis
         ebiten.GamepadAxis(0, 3)} // 3：The vertical value of the right axis
 
-    ebitenutil.DebugPrint(screen, fmt.Sprintf("0: %0.6f, 1: %0.6f", 
+    if err := ebitenutil.DebugPrint(screen, fmt.Sprintf("0: %0.6f, 1: %0.6f", 
          axes[0], 
-         axes[1]))
-    ebitenutil.DebugPrint(screen, fmt.Sprintf("\n2: %0.6f, 3: %0.6f", 
+         axes[1])); err != nil {
+        return err
+    }
+    if err := ebitenutil.DebugPrint(screen, fmt.Sprintf("\n2: %0.6f, 3: %0.6f", 
          axes[2], 
-         axes[3]))
+         axes[3])); err != nil {
+        return err
+    }
 
     return nil
 }
