@@ -19,4 +19,4 @@ If you want to embed your game into your web page, using iframe is strongly reco
 
 # Restrictions
 
-On iOS, touching is required to start sound. This is the browser's restriction.
+On both Android and iOS, touching is required to start sound. This is the browser's restriction.
