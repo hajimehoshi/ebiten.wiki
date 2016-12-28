@@ -207,6 +207,6 @@ Save your file, execute your game, and you'll see the new image is 64 pixels far
 
 ![](http://i.imgur.com/ChN4qp9.png)
 
-By the way, you can also translate each of your image to get the following result.
+By the way, you can also translate your image multiple times and fill different colors to get the following result.
 
 ![](http://i.imgur.com/BVh8SO6.png)
