@@ -12,4 +12,6 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Maze](https://github.com/peterhellberg/maze) by Peter Hellberg
 - [Plasma](https://github.com/peterhellberg/plasma) by Peter Hellberg
 - [Geometry Jumper](https://github.com/ranchblt/geometry-jumper) by Ranch BLT
+- [DCPU](https://github.com/robertsdionne/dcpu) by Robert Dionne
 - [gogosnek](https://github.com/mckinnsb/gogosnek) by Stew Mckinney
+
