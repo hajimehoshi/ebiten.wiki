@@ -3,7 +3,7 @@ See [[Installation]].
 Compile your game with [GopherJS](http://www.gopherjs.org/):
 
 ```sh
-:; gopherjs build -o yourgame.js path/to/yourgame
+$ gopherjs build -o yourgame.js path/to/yourgame
 ```
 
 Then, open the below HTML on your HTTP server:
