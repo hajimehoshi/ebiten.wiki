@@ -33,3 +33,7 @@ See https://github.com/hajimehoshi/ebiten/releases
 3. [[Tutorial:Handle-user-inputs]]
 
    _See how to handles the keyboard, mouse and the gamepad inputs._
+
+# Pronunciation
+
+/ebíten/
