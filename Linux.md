@@ -1,5 +1,7 @@
 See [[installation]].
 
+It is possible to cross-compile ebiten games for Linux, see [[Cross Compiling]]
+
 # Ubuntu
 
 Before installing Ebiten, you might need these libraries:
