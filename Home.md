@@ -4,7 +4,7 @@ Welcome to the Ebiten wiki!
 
 - [[Installation]] (common instruction)
 - [[Windows]]
-- [[Mac OS X]]
+- [[macOS]]
 - [[Linux]]
 - [[Web Browsers]]
 - [[Mobile]]
