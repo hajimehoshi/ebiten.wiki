@@ -5,6 +5,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Switches](https://github.com/hajimehoshi/switches) by Hajime Hoshi
 - [ebiten_stg](https://github.com/ikuo0/game) by ikuo0
 - [AwakEngine](https://github.com/DrJosh9000/awakengine) by Josh Deprez
+- [Dark Forest](https://github.com/DrakeW/DarkForest) by Junyu Wang
 - [zbubble](https://github.com/kostspielig/zbubble) by kostspielig
 - [goinvader](https://github.com/LuccaPrado/goinvader) by Lucca Prado
 - [Wired Logic](https://github.com/martinkirsche/wired-logic) by Martin Kirsche
