@@ -19,7 +19,7 @@ A C compiler is also required before `go get`.
 
 ## MinGW
 
-Get the installer from [MinGW](http://www.mingw.org/) and install it, then set `%PATH%` environment variable.
+Get the installer from [MinGW](http://www.mingw.org/) and install it, then set `PATH` environment variable.
 
 You also can get MinGW via [Scoop](http://scoop.sh/).
 
