@@ -25,7 +25,7 @@ You also can get MinGW via [Scoop](http://scoop.sh/).
 
 ## TDM GCC (recommended)
 
-Get the installer from [TDM GCC](http://tdm-gcc.tdragon.net/download) and install it. `%PATH%` will be set by the install so you don't have to care.
+Get the installer from [TDM GCC](http://tdm-gcc.tdragon.net/download) and install it. `PATH` will be set by the install so you don't have to care.
 
 # Cross Compiling
 
