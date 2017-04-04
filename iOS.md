@@ -1,6 +1,6 @@
 See the document [[Mobile]] for details common in Android and iOS.
 
-# How to build an Android application
+# How to build an iOS application
 
 ## Create a package for mobiles
 
