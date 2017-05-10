@@ -6,6 +6,7 @@ Welcome to the Ebiten wiki!
 - [[Windows]]
 - [[macOS]]
 - [[Linux]]
+- [[FeeBSD]] (experimental)
 - [[Web Browsers]]
 - [[Mobile]]
   - [[Android]]
