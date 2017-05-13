@@ -1,6 +1,6 @@
 See [[installation]].
 
-# Ubuntu
+# Debian / Ubuntu
 
 Before installing Ebiten, you might need these libraries:
 
