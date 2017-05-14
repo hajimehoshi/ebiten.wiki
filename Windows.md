@@ -15,7 +15,7 @@ You also can get Git via [Scoop](http://scoop.sh/).
 
 # Install C compiler
 
-A C compiler is also required before `go get`. There are some choices.
+A C compiler is also required before `go get`. There are some options.
 
 ## Option 1. MinGW
 
