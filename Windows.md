@@ -15,15 +15,15 @@ You also can get Git via [Scoop](http://scoop.sh/).
 
 # Install C compiler
 
-A C compiler is also required before `go get`.
+A C compiler is also required before `go get`. There are some choices.
 
-## MinGW
+## Option 1. MinGW
 
 Get the installer from [MinGW](http://www.mingw.org/) and install it, then set `PATH` environment variable.
 
 You also can get MinGW via [Scoop](http://scoop.sh/).
 
-## TDM GCC (recommended)
+## Option 2. TDM GCC (recommended)
 
 Get the installer from [TDM GCC](http://tdm-gcc.tdragon.net/download) and install it. `PATH` will be set by the install so you don't have to care.
 
