@@ -6,7 +6,7 @@
 
 Ebiten is a cross-platform library, which means you can run Ebiten on these platforms:
 
-* Desktop: Windows, Mac OS X, Linux
+* Desktop: Windows, macOS, Linux, FreeBSD
 * Mobile: Android, iOS
 * Web browser: Chrome and Firefox (powered by GopherJS)
 
