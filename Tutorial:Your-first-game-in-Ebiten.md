@@ -1,6 +1,6 @@
 # What is Ebiten?
 
-[Ebiten (海老天)](https://github.com/hajimehoshi/ebiten) is a 8/16-bit game library written in Go, and you might be wondering what is "海老天". It's actually shrimp of Tempura (≒ fried shrimp) in Japanese 🍤.
+[Ebiten (海老天)](https://github.com/hajimehoshi/ebiten) is a game library written in Go, and you might be wondering what is "海老天". It's actually shrimp of Tempura (≒ fried shrimp) in Japanese 🍤.
 
 ![](http://i.imgur.com/NPbjFJp.png)
 
