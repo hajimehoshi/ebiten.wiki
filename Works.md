@@ -4,6 +4,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [metal](https://github.com/crgimenes/metal) by Cesar Gimenes
 - [Clock of Atonement](http://blockbros.net/tsugunai/) by Daigo Sato and Hajime Hoshi
 - [Inovation 2007 (いの べーしょん 2007)](https://github.com/hajimehoshi/go-inovation) by Hajime Hoshi
+- [ebiten-test](https://github.com/hirowaki/ebiten-test) by Hirowaki
 - [Switches](https://github.com/hajimehoshi/switches) by Hajime Hoshi
 - [ebiten_stg](https://github.com/ikuo0/game) by ikuo0
 - [In Defense of a Dragon](github.com/jacquesh/LD38-InDefenseOfADragon) by Jacques Heunis
