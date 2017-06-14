@@ -6,6 +6,8 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Inovation 2007 (いの べーしょん 2007)](https://github.com/hajimehoshi/go-inovation) by Hajime Hoshi
 - [ebiten-test](https://github.com/hirowaki/ebiten-test) by Hirowaki
 - [Switches](https://github.com/hajimehoshi/switches) by Hajime Hoshi
+- [ebiten_act](https://github.com/ikuo0/game) by ikuo0
+- [ebiten_race](https://github.com/ikuo0/game) by ikuo0
 - [ebiten_stg](https://github.com/ikuo0/game) by ikuo0
 - [In Defense of a Dragon](github.com/jacquesh/LD38-InDefenseOfADragon) by Jacques Heunis
 - [AwakEngine](https://github.com/DrJosh9000/awakengine) by Josh Deprez
