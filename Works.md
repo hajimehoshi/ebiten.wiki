@@ -19,3 +19,4 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Geometry Jumper](https://github.com/ranchblt/geometry-jumper) by Ranch BLT
 - [DCPU](https://github.com/robertsdionne/dcpu) by Robert Dionne
 - [gogosnek](https://github.com/mckinnsb/gogosnek) by Stew Mckinney
+- [Superhero](https://github.com/youngwiseone/Superhero) by youngwiseone
