@@ -1,3 +1,5 @@
+(Note: Has anyone tried this? Hajime Hoshi has not tried yet.)
+
 You may not have a Windows machine handy.
 But thanks to xgo, it is possible to cross-compile games made with Ebiten!
 
