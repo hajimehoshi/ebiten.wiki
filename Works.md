@@ -21,5 +21,6 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Plasma](https://github.com/peterhellberg/plasma) by Peter Hellberg
 - [Geometry Jumper](https://github.com/ranchblt/geometry-jumper) by Ranch BLT
 - [DCPU](https://github.com/robertsdionne/dcpu) by Robert Dionne
+- [GameOfLife](https://github.com/Segmev/GameOfLife) by Segmev
 - [gogosnek](https://github.com/mckinnsb/gogosnek) by Stew Mckinney
 - [Superhero](https://github.com/youngwiseone/Superhero) by youngwiseone
