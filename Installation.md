@@ -14,5 +14,5 @@ go get github.com/gopherjs/webgl
 If you want to recompile every time when you run your game, you can install them.
 
 ```sh
-go install github.com/hajimehoshi/ebiten
+go install github.com/hajimehoshi/ebiten/...
 ```
