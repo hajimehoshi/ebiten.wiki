@@ -12,6 +12,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [ebiten_race](https://github.com/ikuo0/game) by ikuo0
 - [ebiten_stg](https://github.com/ikuo0/game) by ikuo0
 - [In Defense of a Dragon](github.com/jacquesh/LD38-InDefenseOfADragon) by Jacques Heunis
+- [Tail Gunner](https://stackboot.github.io/tailgunner/) by Jake
 - [AwakEngine](https://github.com/DrJosh9000/awakengine) by Josh Deprez
 - [Dark Forest](https://github.com/DrakeW/DarkForest) by Junyu Wang
 - [zbubble](https://github.com/kostspielig/zbubble) by kostspielig
