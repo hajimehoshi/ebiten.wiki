@@ -2,6 +2,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 
 - [Text @ttack](https://atolverderben.itch.io/text-attack) by atolVerderben
 - [le_grand_soir](https://github.com/pbailhache/le_grand_soir) by Bailhache Pierre
+- [Invaders](https://github.com/Bredgren/invaders) by Bredgren
 - [metal](https://github.com/crgimenes/metal) by Cesar Gimenes
 - [Clock of Atonement](http://blockbros.net/tsugunai/) by Daigo Sato and Hajime Hoshi
 - [Inovation 2007 (いの べーしょん 2007)](https://github.com/hajimehoshi/go-inovation) by Hajime Hoshi
