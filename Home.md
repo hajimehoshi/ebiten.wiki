@@ -31,6 +31,11 @@ See https://github.com/hajimehoshi/ebiten/releases
 
    _See how to handles the keyboard, mouse and the gamepad inputs._
 
+# Others
+
+* [[FAQ]]
+* [[Works]]
+
 # Pronunciation
 
 /ebíten/
