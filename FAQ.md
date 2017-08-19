@@ -25,5 +25,6 @@ func update(screen *ebiten.Image) error {
                         return err
                 }
         }
+        return nil
 }
 ```
