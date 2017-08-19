@@ -1,4 +1,5 @@
 - [[Home]]
 - [[Installation]]
 - [[Commuity]]
+- [[FAQ]]
 - [[Works]]
