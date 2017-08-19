@@ -8,4 +8,4 @@ See [the discussion #137](https://github.com/hajimehoshi/ebiten/issues/137) on o
 
 ## How to take a screenshot?
 
-As a `ebiten.Image` is just a standard `image.Image`, you can pass it to, e.g. `png.Decode`.
+As a `ebiten.Image` is just a standard `image.Image`, you can pass it to, e.g. `png.Encode`.
