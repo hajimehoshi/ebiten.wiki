@@ -2,7 +2,7 @@
 
 The less draw commands, the better the performance is.
 
-One drawing function like `DrawImage` or `Fill` is treated as one (internal) draw command, but there is an exception. The two or more successive commands are treated as one draw command when
+One drawing function like `DrawImage` or `Fill` is treated as one (internal) draw command, but there is an exception. The two or more successive commands are treated as one draw command when all the below conditions are satisfied:
 
 * All functions are `DrawImage`
 * All the render targets are same (`A` in `A.DrawImage(B, op)`)
@@ -30,4 +30,4 @@ B.DrawImage(A, op)
 
 # Avoid using the screen as a render source
 
-The screen is a special image because the image is cleared every frame. As explained above, Ebiten records a drawing function calls but using the screen  as a render source makes the calculation complicated.
+The screen is a special image because the image is cleared at every frame. As explained above, Ebiten records a drawing function calls but using the screen  as a render source makes the calculation complicated.
