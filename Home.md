@@ -17,6 +17,12 @@ Welcome to the Ebiten wiki!
 
 See https://github.com/hajimehoshi/ebiten/releases
 
+# Documents
+
+* [[Performance Tips]]
+* [[FAQ]]
+* [[Works]]
+
 # Tutorials
 
 1. [[Tutorial:Your-first-game-in-Ebiten]]
@@ -30,11 +36,6 @@ See https://github.com/hajimehoshi/ebiten/releases
 3. [[Tutorial:Handle-user-inputs]]
 
    _See how to handles the keyboard, mouse and the gamepad inputs._
-
-# Others
-
-* [[FAQ]]
-* [[Works]]
 
 # Pronunciation
 
