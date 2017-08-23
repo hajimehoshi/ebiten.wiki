@@ -18,7 +18,7 @@ Ebiten records almost all draw functions in order to restore when context lost h
 
 ```
 A.DrawImage(B, op) // B is a render source
-B.DrawImage(C, op) // tries to change B's pixels. Don't do that if possible.
+B.DrawImage(C, op) // tries to change B's pixels. Don't do this if possible.
 ```
 
 As well, cyclic drawing should also be avoided.
