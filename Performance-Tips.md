@@ -10,7 +10,7 @@ One drawing function like `DrawImage` or `Fill` is treated as one (internal) dra
 * All the color matrices are same
 * All the composite modes are same
 
-examples/sprites is a good example to draw > 10000 sprites with one draw commands.
+examples/sprites is a good example to draw > 10000 sprites with one draw command.
 
 # Avoid changing render sources' pixels
 
