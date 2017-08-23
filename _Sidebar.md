@@ -2,4 +2,5 @@
 - [[Installation]]
 - [[Commuity]]
 - [[FAQ]]
+- [[Performance Tips]]
 - [[Works]]
