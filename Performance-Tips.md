@@ -4,7 +4,7 @@ The less draw commands, the better the performance is.
 
 One drawing function like `DrawImage` or `Fill` is treated as one (internal) draw command, but there is an exception. The two or more successive commands are treated as one draw command when all the below conditions are satisfied:
 
-* All functions are `DrawImage`
+* All the functions are `DrawImage`
 * All the render targets are same (`A` in `A.DrawImage(B, op)`)
 * All the render sources are same (`B` in `A.DrawImage(B, op)`)
 * All the color matrices are same
