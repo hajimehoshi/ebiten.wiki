@@ -39,7 +39,7 @@ See https://github.com/hajimehoshi/ebiten/releases
 
 # Slides
 
-- [https://docs.google.com/presentation/d/e/2PACX-1vSvgV6cyIheAXX0r8dBSyLbUoI4k44TgXfLgxPlWSkXnXqkyEOHTwrVea3lvwUr9ZhZ7v6nU8UwVsGX/pub?start=false&loop=false&delayms=3000&slide=id.p](golang.tokyo #8 on 2017-08-28)
+- ["Ebiten" at golang.tokyo #8 on 2017-08-28](https://docs.google.com/presentation/d/e/2PACX-1vSvgV6cyIheAXX0r8dBSyLbUoI4k44TgXfLgxPlWSkXnXqkyEOHTwrVea3lvwUr9ZhZ7v6nU8UwVsGX/pub?start=false&loop=false&delayms=3000&slide=id.p)
 
 # Pronunciation
 
