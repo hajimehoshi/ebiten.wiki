@@ -1,3 +1,13 @@
+# General
+
+## `go run path/to/mygame` is too slow
+
+You can install Ebiten library with the below command so that you can avoid compiling Ebiten each time when compiling your game.
+
+```shell
+go install github.com/hajimehoshi/ebiten/...
+```
+
 # Graphics
 
 ## How to draw lines?
