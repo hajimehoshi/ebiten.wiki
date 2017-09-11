@@ -1,6 +1,6 @@
 # General
 
-## `go run path/to/mygame` is too slow
+## `go run` is too slow
 
 You can install Ebiten library with the below command so that you can avoid compiling Ebiten each time when compiling your game.
 
