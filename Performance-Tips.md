@@ -11,7 +11,7 @@ One drawing function like `DrawImage` or `Fill` is usually treated as one (inter
 
 examples/sprites is a good example to draw > 10000 sprites with one draw command.
 
-All drawing commands for one image are not needed to be successive. For example, in `A.DrawImage(B, op); C.DrawImage(D, op); A.DrawImage(B, op)`, the first and third command can be merged.
+All drawing commands for one image are not needed to be successive for merging. For example, in `A.DrawImage(B, op); C.DrawImage(D, op); A.DrawImage(B, op)`, the first and third command can be merged.
 
 # Avoid changing render sources' pixels
 
