@@ -2,15 +2,16 @@
 
 The less draw commands, the better the performance is.
 
-One drawing function like `DrawImage` or `Fill` is treated as one (internal) draw command, but there is an exception. The two or more successive commands are treated as one draw command when all the below conditions are satisfied:
+One drawing function like `DrawImage` or `Fill` is usually treated as one (internal) draw command, but there is an exception. Drawing commands for one image are treated as one draw command when all the below conditions are satisfied:
 
 * All the functions are `DrawImage`
-* All the render targets are same (`A` in `A.DrawImage(B, op)`)
-* All the render sources are same (`B` in `A.DrawImage(B, op)`)
+* All the render sources are same (`B` in `A.DrawImage(B, op)`) and not changed.
 * All the color matrices are same
 * All the composite modes are same
 
 examples/sprites is a good example to draw > 10000 sprites with one draw command.
+
+All drawing commands for one image are not needed to be successive. For example, in `A.DrawImage(B, op); C.DrawImage(D, op); A.DrawImage(B, op)`, the first and third command can be merged.
 
 # Avoid changing render sources' pixels
 
