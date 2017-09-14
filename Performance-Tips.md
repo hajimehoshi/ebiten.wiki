@@ -26,7 +26,7 @@ As well, cyclic drawing should also be avoided.
 
 ```
 A.DrawImage(B, op)
-B.DrawImage(A, op)
+B.DrawImage(A, op) // cyclic drawing! Avoid this if possible.
 ```
 
 # Avoid using the screen as a render source
@@ -35,7 +35,7 @@ The screen is a special image because the image is cleared at every frame. As ex
 
 # Don't call (*Image).ReplacePixels too much
 
-ReplacePixels is a relatively heavy function that calls glTexSubImage2D internally.
+ReplacePixels is a relatively heavy function that calls `glTexSubImage2D` internally.
 
 # Don't call (*Image).At too much
 
