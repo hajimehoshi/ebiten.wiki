@@ -44,4 +44,4 @@ See https://github.com/hajimehoshi/ebiten/releases
 
 # Pronunciation
 
-/ebíten/
+/ebíteɴ/
