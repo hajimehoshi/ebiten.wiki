@@ -38,6 +38,10 @@ See https://github.com/hajimehoshi/ebiten/releases
 
    _See how to handles the keyboard, mouse and the gamepad inputs._
 
+4. [[Tutorial:Playing-Sounds]]
+
+   _See how easy it is to set up sounds in your program._
+
 # Slides
 
 - ["Ebiten" at golang.tokyo #8 on 2017-08-28](https://docs.google.com/presentation/d/e/2PACX-1vSvgV6cyIheAXX0r8dBSyLbUoI4k44TgXfLgxPlWSkXnXqkyEOHTwrVea3lvwUr9ZhZ7v6nU8UwVsGX/pub?start=false&loop=false&delayms=3000&slide=id.p)
