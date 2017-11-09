@@ -27,7 +27,8 @@ func update(screen *ebiten.Image) error {
         // render to the screen
 
         if needsToTakeScreenshot {
-                f, err := os.Create("screen.png")                                               
+                f, err := os.Create("screen.png")
+                defer f.Close()
                 if err != nil {
                         return err
                 }
