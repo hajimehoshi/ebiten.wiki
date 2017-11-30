@@ -29,6 +29,4 @@ Once an audio context has been created and sounds have been loaded, playing the 
 
 3) Call audioPlayer.Play() to start the sound!
 
-4) Call audioContext.Update() somewhere in the function passed to ebiten.Run()
-
 A complete example of playing a .wav sound can be [found here](https://github.com/hajimehoshi/ebiten/blob/master/examples/wav/main.go).
