@@ -25,8 +25,8 @@ Once an audio context has been created and sounds have been loaded, playing the 
 
 1) Define something to trigger playing the sound (ie: check for a button press). Call audioPlayer.IsPlaying() to check if the sound is already playing. Unless you want some sort of reverb/garbled sound, you typically don't want to play the sound while it's already playing.
 
-2) Call audioPlayer.Rewind() to seek the file to the very beginning
+2) Call `audioPlayer.Rewind()` to seek the file to the very beginning (this is not necessary for the first time, but if you want to reuse the same `audioPlayer` multiple times, `Rewind` is necessary)
 
-3) Call audioPlayer.Play() to start the sound!
+3) Call `audioPlayer.Play()` to start the sound!
 
 A complete example of playing a .wav sound can be [found here](https://github.com/hajimehoshi/ebiten/blob/master/examples/wav/main.go).
