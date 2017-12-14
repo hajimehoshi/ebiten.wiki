@@ -25,6 +25,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Wired Logic](https://github.com/martinkirsche/wired-logic) by Martin Kirsche
 - [Conway's Game of Life](https://github.com/martinlindhe/gol) by Martin Lindhe
 - [sznake](https://github.com/mateusz/sznake) by Mateusz U
+- [ox](https://github.com/Lytecyde/ox) by Mik Seljamaa
 - [Maze](https://github.com/peterhellberg/maze) by Peter Hellberg
 - [Plasma](https://github.com/peterhellberg/plasma) by Peter Hellberg
 - [Geometry Jumper](https://github.com/ranchblt/geometry-jumper) by Ranch BLT
