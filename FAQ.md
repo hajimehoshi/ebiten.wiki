@@ -8,6 +8,8 @@ You can install Ebiten library with the below command so that you can avoid comp
 go install github.com/hajimehoshi/ebiten/...
 ```
 
+As of Go 1.10, build cache system is changed and you might not need the above tips.
+
 # Graphics
 
 ## How to draw lines?
