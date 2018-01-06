@@ -1,6 +1,7 @@
 The list of works that use Ebiten (author names' alphabetical order). Feel free to add games to this list!
 
 - [protozoa](https://github.com/Zebbeni/protozoa) by Andrew Albers
+- [Spaloosh!](https://github.com/atolVerderben/Spaloosh) by atolVerderben
 - [Text @ttack](https://atolverderben.itch.io/text-attack) by atolVerderben
 - [le_grand_soir](https://github.com/pbailhache/le_grand_soir) by Bailhache Pierre
 - [Invaders](https://github.com/Bredgren/invaders) by Bredgren
