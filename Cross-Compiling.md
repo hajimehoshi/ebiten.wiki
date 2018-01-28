@@ -9,7 +9,7 @@ go get golang.org/x/sys/windows
 Then you'll need the mingw compiler. For example, on Debian/Ubuntu, run this command:
 
 ```sh
-sudo apt install mingw-w64
+sudo apt-get install mingw-w64
 ```
 
 _Note:_ If package cannot be found on ubuntu make sure you've added the multiverse repository (`sudo add-apt-repository multiverse`)
