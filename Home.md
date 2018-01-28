@@ -4,6 +4,7 @@ Welcome to the Ebiten wiki!
 
 - [[Installation]] (common instruction)
 - [[Windows]]
+  - [[Cross Compiling]]
 - [[macOS]]
 - [[Linux]]
 - [[FreeBSD]]
