@@ -27,6 +27,8 @@ See https://github.com/hajimehoshi/ebiten/releases
 
 # Tutorials
 
+**Feel free to add your tutorial! :-)**
+
 1. [[Tutorial:Your-first-game-in-Ebiten]]
 
     _A simple "Hello, world!" example._
