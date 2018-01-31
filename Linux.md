@@ -14,7 +14,7 @@ Before installing Ebiten, you might need these libraries:
 
 To install the dependencies on Ubuntu, run
 ```sh
-$ sudo apt-get install libglu1-mesa-dev libgles2-mesa-dev libxrandr-dev libxcursor-dev libxinerama-dev libxi-dev libasound2-dev
+$ sudo apt install libglu1-mesa-dev libgles2-mesa-dev libxrandr-dev libxcursor-dev libxinerama-dev libxi-dev libasound2-dev
 ```
 
 Ebiten is tested on Ubuntu Linux x64.
