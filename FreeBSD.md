@@ -4,7 +4,10 @@ Sometimes packages installed via `pkg` might not work. Even if you get an iso fi
 
 ```
 freebsd-update -r 11.1-RELEASE upgrade
+freebsd-update install
 ```
+
+You might need to reboot and `freebsd-update install` again.
 
 For more detail, see [the official manual](https://www.freebsd.org/doc/handbook/updating-upgrading-freebsdupdate.html).
 
