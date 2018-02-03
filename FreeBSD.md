@@ -17,7 +17,7 @@ export LIBRARY_PATH=/usr/local/lib:${LIBRARY_PATH}
 Install Go via `pkg` command or [the official site](https://golang.org/). 
 
 ```
-$ pkg install go1.8
+$ pkg install go1.9
 ```
 
 Git is required.
