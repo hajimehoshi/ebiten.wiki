@@ -21,11 +21,11 @@ A C compiler is also required before `go get`. There are some options.
 
 ### Option 1. MinGW official
 
-Get the installer from [MinGW](http://www.mingw.org/) and install it, then set `PATH` environment variable.
+Get the installer from [MinGW](http://www.mingw.org/) and install it, then set `PATH` environment variable. It might be hard to find where to download the installer, and in this case, using scoops would be a good option.
 
 ### Option 2. Scoop
 
-You also can get MinGW via [Scoop](http://scoop.sh/). This is the easiest way IMO.
+You also can get MinGW via [Scoop](http://scoop.sh/). This is the easiest way.
 
 ### Option 3. TDM GCC
 
