@@ -27,7 +27,7 @@ Since that's quite a messy command to use each time you want to test your progra
 * add the below line to the bottom of the file:
 
 ```sh
-alias LinuxtoWindows="export CXX=x86_64-w64-mingw32-g++ && export CC=x86_64-w64-mingw32-gcc && CGO_ENABLED=1 && GOOS=windows"
+alias LinuxtoWindows="export CXX=x86_64-w64-mingw32-g++ && export CC=x86_64-w64-mingw32-gcc && export CGO_ENABLED=1 && export GOOS=windows"
 ```
 
 Now you may simply use `LinuxToWindows && go build file.go` to cross compile.
