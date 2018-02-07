@@ -6,7 +6,8 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [le_grand_soir](https://github.com/pbailhache/le_grand_soir) by Bailhache Pierre
 - [Invaders](https://github.com/Bredgren/invaders) by Bredgren
 - [metal](https://github.com/crgimenes/metal) by Cesar Gimenes
-- [Clock of Atonement](http://blockbros.net/tsugunai/) by Daigo Sato and Hajime Hoshi
+- [Bluebird of Happiness](http://blockbros.net/bluebird/) by Daigo Sato
+- [Clock of Atonement](http://blockbros.net/tsugunai/) by Daigo Sato
 - [Intel 8080 Emulator](https://github.com/Insood/8080) by Gary
 - [Memory Game](https://github.com/GeorgeLoo/golang-ebiten-memoryGame) by George Loo
 - [Inovation 2007 (いの べーしょん 2007)](https://github.com/hajimehoshi/go-inovation) by Hajime Hoshi
