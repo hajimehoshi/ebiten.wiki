@@ -26,3 +26,9 @@ If you wish to install Ebiten on Fedora you need to get dependencies equivalent 
 ```sh
 $ sudo dnf install mesa-libGLU-devel mesa-libGLES-devel libXrandr-devel libXcursor-devel libXinerama-devel libXi-devel alsa-lib-devel
 ```
+
+# Solus
+To get the required dependencies, run this command:
+```sh
+$ sudo eopkg install libglu-devel libx11-devel libxrandr-devel libxinerama-devel libxcursor-devel libxi-devel 
+```
