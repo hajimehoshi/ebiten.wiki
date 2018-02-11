@@ -20,6 +20,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [In Defense of a Dragon](github.com/jacquesh/LD38-InDefenseOfADragon) by Jacques Heunis
 - [Tail Gunner](https://stackboot.github.io/tailgunner/) by Jake
 - [AwakEngine](https://github.com/DrJosh9000/awakengine) by Josh Deprez
+- [GoTetris](https://github.com/jphalimi/GoTetris) by jphalimi
 - [Dark Forest](https://github.com/DrakeW/DarkForest) by Junyu Wang
 - [OS War](https://github.com/hasokon/oswar) by Kentaro Iwata
 - [zbubble](https://github.com/kostspielig/zbubble) by kostspielig
