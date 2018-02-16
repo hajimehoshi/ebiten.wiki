@@ -2,6 +2,8 @@ Welcome to the Ebiten wiki!
 
 **Contributions are welcome!**
 
+# Platforms
+
 - [[Installation]] (common instruction)
 - [[Windows]]
   - [[Cross Compiling]]
