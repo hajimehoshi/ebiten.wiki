@@ -9,12 +9,12 @@ Welcome to the Ebiten wiki!
   - [[Cross Compiling]]
 - [[macOS]]
 - [[Linux]]
+  - [[PocketCHIP]] (experimental)
 - [[FreeBSD]]
 - [[Web Browsers]]
 - [[Mobile]]
   - [[Android]]
   - [[iOS]]
-- [[PocketCHIP]] (experimental)
 
 # Packages
 
