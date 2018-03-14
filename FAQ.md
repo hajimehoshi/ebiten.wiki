@@ -6,7 +6,7 @@ With the build tag, `go get -u github.com/hajimehoshi/ebiten/...` doesn't instal
 
 Such build tags are an idiom you can find e.g. in `golang.org/x/exp/shiny/example`.
 
-## How can I run examples on browsers?
+## How can I run the examples on browsers?
 
 Run `gopherjs serve --tags=example` and see e.g.  `https://127.0.0.1:8080/github.com/hajimehoshi/ebiten/examples/blocks`.
 
