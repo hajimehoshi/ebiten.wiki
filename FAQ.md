@@ -6,6 +6,10 @@ With the build tag, `go get -u github.com/hajimehoshi/ebiten/...` doesn't instal
 
 Such build tags are an idiom you can find e.g. in `golang.org/x/exp/shiny/example`.
 
+## How can I run examples on browsers?
+
+Run `gopherjs serve --tags=example` and see e.g.  `https://127.0.0.1:8080/github.com/hajimehoshi/ebiten/examples/blocks`.
+
 ## My app built with Ebiten creates an unknown process `Console Window Host`. What is this?
 
 This is because your app is still a console app, not a GUI app. Ebiten tries to close the console when necessary, but the app itself is still not recognized as a GUI app. You can suppress this by specifying ldflags when go-building like this:
