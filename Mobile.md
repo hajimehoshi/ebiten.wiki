@@ -1,8 +1,20 @@
-Ebiten game can be built for Android and iOS by using [`gomobile bind`](https://golang.org/x/mobile/cmd/gomobile), which generates a shared library file (aar on Android or .framework on iOS). Note that Ebiten doesn't accept `gomobile build`, which generates an application file (apk on Android or ipa on iOS). Why Ebiten only uses `gomobile bind` is because `gomobile build` is difficult to build an actual application in Play store or Apple store. `gomobile build` is very easy to use to generate an application written only in Go, but the application includes only one OpenGL surface. Even if you want to an advertisement or use inputting via a software keyboard, it is almost impossible. On the other hand, `gomobile bind` generates a shared library and you'd need some glue Java/Objective-C code to use this, but that offers flexibility where you can do everything.
+Ebiten game can be built for Android and iOS by using both [`gomobile bind` and `gomobile build`](https://golang.org/x/mobile/cmd/gomobile). `gomobile bind` generates a shared library file (.aar for Android or .framework for iOS), while `gomobile build` generates a complete application (.apk for Android or .ipa for iOS).
+
+Although Ebiten accepts both, it is recommended to use `gomobile bind` for actual use. `gomobile build` is difficult to build an actual application in Play store or Apple store. `gomobile build` is very easy to use to generate an application written only in Go, but the application includes only one OpenGL surface. Even if you want to an advertisement or use inputting via a software keyboard, it is almost impossible. On the other hand, `gomobile bind` generates a shared library and you'd need some glue Java/Objective-C code to use this, but that offers flexibility where you can do everything.
 
 # Actual example
 
 [Inovation 2007](https://github.com/hajimehoshi/go-inovation) is an actual Android/iOS game using Ebiten. This application has been released in [Play Store](https://play.google.com/store/apps/details?id=com.hajimehoshi.goinovation) and [Apple Store](https://itunes.apple.com/us/app/id1132624266).
+
+## `gomobile build`
+
+Note that you need to specify build tag `gomobilebuild` so far. If you want to build & install go-inovation on Android, run
+
+```sh
+gomobile install -tags=gomobilebuild github.com/hajimehoshi/go-inovation
+```
+
+And you can find go-inovation runs on your Android device.
 
 # Context lost
 
@@ -10,7 +22,7 @@ OpenGL context lost usually happens, e.g. when you switch applications. When thi
 
 Ebiten automatically records all drawing command history and pixel data, and they are used when recovering from context lost.
 
-# How to build an application
+# How to build an application (`gomobile bind`)
 
 ## Create a package for mobiles
 
