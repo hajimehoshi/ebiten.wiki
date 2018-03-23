@@ -6,21 +6,35 @@ Although Ebiten accepts both, it is recommended to use `gomobile bind` for actua
 
 [Inovation 2007](https://github.com/hajimehoshi/go-inovation) is an actual Android/iOS game using Ebiten. This application has been released in [Play Store](https://play.google.com/store/apps/details?id=com.hajimehoshi.goinovation) and [Apple Store](https://itunes.apple.com/us/app/id1132624266).
 
-## `gomobile build`
+# Context lost
 
-Note that you need to specify build tag `gomobilebuild` so far. If you want to build & install go-inovation on Android, run
+OpenGL context lost usually happens, e.g. when you switch applications. When this happens, all data in GPU are invalidated.
+
+Ebiten automatically records all drawing command history and pixel data, and they are used when recovering from context lost.
+
+# How to build an application `gomobile build`
+
+Note that you need to specify build tag `gomobilebuild` so far when you use `gomobile build`.
+
+```sh
+gomobile build -tags=gomobilebuild github.com/yourname/yourgame
+```
+
+If you want to run Ebiten examples that require `examples` build tags, run
+
+```sh
+gomobile build -tags="gomobilebuild examples" github.com/hajimehoshi/ebiten/examples/paint
+```
+
+Unfortunately, It looks like there is a bug in gomobile that you can't build '2048' :-(
+
+`gomobile install` builds and installs a package to your Android device. If you want to build and install go-inovation on Android at the same time, run
 
 ```sh
 gomobile install -tags=gomobilebuild github.com/hajimehoshi/go-inovation
 ```
 
 And you can find go-inovation runs on your Android device.
-
-# Context lost
-
-OpenGL context lost usually happens, e.g. when you switch applications. When this happens, all data in GPU are invalidated.
-
-Ebiten automatically records all drawing command history and pixel data, and they are used when recovering from context lost.
 
 # How to build an application (`gomobile bind`)
 
