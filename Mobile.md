@@ -12,7 +12,7 @@ OpenGL context lost usually happens, e.g. when you switch applications. When thi
 
 Ebiten automatically records all drawing command history and pixel data, and they are used when recovering from context lost.
 
-# How to build an application `gomobile build`
+# How to build an application (`gomobile build`)
 
 Note that you need to specify build tag `gomobilebuild` so far when you use `gomobile build`.
 
