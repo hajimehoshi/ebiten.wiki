@@ -1,5 +1,7 @@
 See the document [[Mobile]] for details common in Android and iOS.
 
+In this article, we explain `gomobile bind` usage, not `gomobile build` usage.
+
 # How to build an Android application
 
 ## Create a package for mobiles
