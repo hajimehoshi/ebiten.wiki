@@ -30,5 +30,5 @@ $ sudo dnf install mesa-libGLU-devel mesa-libGLES-devel libXrandr-devel libXcurs
 # Solus
 To get the required dependencies, run this command:
 ```sh
-$ sudo eopkg install libglu-devel libx11-devel libxrandr-devel libxinerama-devel libxcursor-devel libxi-devel 
+$ sudo eopkg install libglu-devel libx11-devel libxrandr-devel libxinerama-devel libxcursor-devel libxi-devel alsa-lib-devel 
 ```
