@@ -37,4 +37,5 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [DCPU](https://github.com/robertsdionne/dcpu) by Robert Dionne
 - [GameOfLife](https://github.com/Segmev/GameOfLife) by Segmev
 - [gogosnek](https://github.com/mckinnsb/gogosnek) by Stew Mckinney
+- [Amplitude](https://github.com/yodamerlin/amplitude) by yodamerlin
 - [Superhero](https://github.com/youngwiseone/Superhero) by youngwiseone
