@@ -9,6 +9,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Bluebird of Happiness](http://blockbros.net/bluebird/) by Daigo Sato
 - [Clock of Atonement](http://blockbros.net/tsugunai/) by Daigo Sato
 - [TANKS!](https://github.com/explodes/tanks) by Evan Leis
+- [Tello Drone Control](https://github.com/socketbind/drone-control) by Gabriel Miklós
 - [Intel 8080 Emulator](https://github.com/Insood/8080) by Gary
 - [Memory Game](https://github.com/GeorgeLoo/golang-ebiten-memoryGame) by George Loo
 - [Inovation 2007 (いの べーしょん 2007)](https://github.com/hajimehoshi/go-inovation) by Hajime Hoshi
