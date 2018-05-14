@@ -12,6 +12,7 @@ Welcome to the Ebiten wiki!
   - [[PocketCHIP]] (experimental)
 - [[FreeBSD]]
 - [[Web Browsers]]
+  - [[WebAssembly]]
 - [[Mobile]]
   - [[Android]]
   - [[iOS]]
