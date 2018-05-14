@@ -7,6 +7,6 @@ After that, use the compiled `go` binary.
 
 # Get the template HTML
 
-https://github.com/golang/go/tree/master/misc/wasm
+https://github.com/neelance/go/tree/wasm-wip/misc/wasm
 
 TBD
