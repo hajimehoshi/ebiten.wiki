@@ -40,3 +40,4 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [gogosnek](https://github.com/mckinnsb/gogosnek) by Stew Mckinney
 - [Amplitude](https://github.com/yodamerlin/amplitude) by yodamerlin
 - [Superhero](https://github.com/youngwiseone/Superhero) by youngwiseone
+- [Action Chess](https://windo.itch.io/action-chess) by windo
