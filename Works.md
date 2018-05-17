@@ -12,6 +12,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Tello Drone Control](https://github.com/socketbind/drone-control) by Gabriel Miklós
 - [Intel 8080 Emulator](https://github.com/Insood/8080) by Gary
 - [Memory Game](https://github.com/GeorgeLoo/golang-ebiten-memoryGame) by George Loo
+- [go-8](github.com/hajimehoshi/go-8) by Gyanendra Mishra
 - [Inovation 2007 (いの べーしょん 2007)](https://github.com/hajimehoshi/go-inovation) by Hajime Hoshi
 - [Anagoten samples](https://hirowaki.github.io/anagoten/) by Hirowaki
 - [ebiten-test](https://github.com/hirowaki/ebiten-test) by Hirowaki
