@@ -8,6 +8,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [metal](https://github.com/crgimenes/metal) by Cesar Gimenes
 - [Bluebird of Happiness](http://blockbros.net/bluebird/) by Daigo Sato
 - [Clock of Atonement](http://blockbros.net/tsugunai/) by Daigo Sato
+- [Yuripple Making](https://github.com/ei1chi/yuripple-making) by ei1chi
 - [TANKS!](https://github.com/explodes/tanks) by Evan Leis
 - [Tello Drone Control](https://github.com/socketbind/drone-control) by Gabriel Miklós
 - [Intel 8080 Emulator](https://github.com/Insood/8080) by Gary
