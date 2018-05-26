@@ -136,7 +136,7 @@ And run your game then try to move your mouse to see the result.
 
 # Controller inputs
 
-If you own a gamepad, you can now connect it to your computer and prepare to use it later. In out example, we use a Playstation 3 controller.
+If you own a gamepad, you can now connect it to your computer and prepare to use it later. In our example, we use a Playstation 3 controller.
 
 ## Key maps
 
