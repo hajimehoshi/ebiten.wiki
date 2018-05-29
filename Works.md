@@ -10,6 +10,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Clock of Atonement](http://blockbros.net/tsugunai/) by Daigo Sato
 - [Yuripple Making](https://github.com/ei1chi/yuripple-making) by ei1chi
 - [TANKS!](https://github.com/explodes/tanks) by Evan Leis
+- [apple2-go](https://github.com/freewilll/apple2-go) by freewill
 - [Tello Drone Control](https://github.com/socketbind/drone-control) by Gabriel Miklós
 - [Intel 8080 Emulator](https://github.com/Insood/8080) by Gary
 - [Memory Game](https://github.com/GeorgeLoo/golang-ebiten-memoryGame) by George Loo
