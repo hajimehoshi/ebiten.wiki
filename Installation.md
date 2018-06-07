@@ -8,7 +8,7 @@ If you want to run your game on a web browser, execute this:
 
 ```sh
 go get github.com/gopherjs/gopherjs
-go get github.com/gopherjs/webgl
+go get github.com/hajimehoshi/gopherwasm
 ```
 
 If you don't want to recompile every time when you run your game, you can install them.
