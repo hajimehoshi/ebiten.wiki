@@ -1,5 +1,11 @@
 See [[Installation]].
 
+Install `gopherjs` command.
+
+```sh
+$ go get github.com/gopherjs/gopherjs
+```
+
 Compile your game with [GopherJS](http://www.gopherjs.org/):
 
 ```sh
