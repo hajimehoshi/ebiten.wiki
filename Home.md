@@ -11,7 +11,8 @@ Welcome to the Ebiten wiki!
 - [[Linux]]
   - [[PocketCHIP]] (experimental)
 - [[FreeBSD]]
-- [[Web Browsers]]
+- Web Browsers
+  - [[GopherJS]]
   - [[WebAssembly]]
 - [[Mobile]]
   - [[Android]]
