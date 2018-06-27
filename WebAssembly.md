@@ -1,3 +1,5 @@
+This document is TBD. Write about Go 1.11 beta.
+
 # Get the latest Go
 
 1. Checkout [neelance's wasm-wip branch of the Go compiler](https://github.com/neelance/go/tree/wasm-wip)
