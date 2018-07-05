@@ -5,12 +5,16 @@ As there are differences between the latest Go and Go 1.11 beta, I recommend to 
 1. Checkout the latest Go (https://go.googlesource.com/go)
 2. Compile the compiler by running `./make.bash`
 
-After that, use the compiled `go` binary.
-
 # Compile your game
 
 ```sh
 GOOS=js GOARCH=wasm /path/to/latest/gocode/bin/go build -o yourgame.wasm github.com/yourname/yourgame
+```
+
+# Copy `wasm_exec.js` to execute the Wasm binary
+
+```sh
+cp /path/to/latest/gocode/bin/go/misc/wasm_exec.js .
 ```
 
 # Create an HTML
