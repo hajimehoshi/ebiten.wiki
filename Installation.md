@@ -26,10 +26,12 @@ As of Go 1.11, modules are introduced experimentally. If you want to use Ebiten 
 mkdir mygo
 cd mygo
 go1.11beta2 mod -init -module example.com/m
-#   The above module name is arbitrary. If you want to make this public on GitHub later,
+#   The above module name is arbitrary.
+#   If you want to make this public on GitHub later,
 #   name it properly like github.com/yourname/yourgame.
 
-# Get the latest Ebiten (This is optional: If you skip this, the latest stable version will be used)
+# Get the latest Ebiten (This is optional:
+# If you skip this, the latest stable version will be used.)
 go1.11beta2 get github.com/hajimehoshi/ebiten@master
 
 # Write your game
