@@ -22,7 +22,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [ebiten_act](https://github.com/ikuo0/game) by ikuo0
 - [ebiten_race](https://github.com/ikuo0/game) by ikuo0
 - [ebiten_stg](https://github.com/ikuo0/game) by ikuo0
-- [In Defense of a Dragon](github.com/jacquesh/LD38-InDefenseOfADragon) by Jacques Heunis
+- [In Defense of a Dragon](https://github.com/jacquesh/LD38-InDefenseOfADragon) by Jacques Heunis
 - [Tail Gunner](https://stackboot.github.io/tailgunner/) by Jake
 - [AwakEngine](https://github.com/DrJosh9000/awakengine) by Josh Deprez
 - [GoTetris](https://github.com/jphalimi/GoTetris) by jphalimi
