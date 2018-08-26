@@ -1,4 +1,6 @@
-The easiest way is to use [WasmServe](https://github.com/hajimehoshi/wasmserve) with the latest Go.
+~The easiest way is to use [WasmServe](https://github.com/hajimehoshi/wasmserve) with the latest Go.~ WasmServe doesn't work well with modules. Stay tuned!
+
+This article introduces a regular way to build an Ebiten app as a WebAssembly port.
 
 # Requirements
 
