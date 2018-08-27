@@ -31,7 +31,7 @@ cp $GOROOT/misc/wasm/wasm_exec.js .
 ```
 Source: [https://github.com/golang/go/tree/master/misc/wasm](https://github.com/golang/go/tree/master/misc/wasm)
 
-# Create an HTML
+## Create an HTML
 
 ```html
 <!DOCTYPE html>
