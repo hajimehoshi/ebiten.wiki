@@ -10,6 +10,7 @@ This article introduces a regular way to build an Ebiten app as a WebAssembly po
 # 1. WasmServe
 
 ```sh
+go get github.com/hajimehoshi/wasmserve
 cd yourgame
 wasmserve
 ```
