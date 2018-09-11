@@ -42,6 +42,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Go-fire](https://github.com/ryosama/go-fire) by ryosama
 - [GameOfLife](https://github.com/Segmev/GameOfLife) by Segmev
 - [gogosnek](https://github.com/mckinnsb/gogosnek) by Stew Mckinney
+- [pacman](https://github.com/skatiyar/pacman) by Suyash Katiyar
 - [Action Chess](https://windo.itch.io/action-chess) by windo
 - [Amplitude](https://github.com/yodamerlin/amplitude) by yodamerlin
 - [Superhero](https://github.com/youngwiseone/Superhero) by youngwiseone
