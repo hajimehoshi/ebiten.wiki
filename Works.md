@@ -4,6 +4,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Spaloosh!](https://github.com/atolVerderben/Spaloosh) by atolVerderben
 - [Text @ttack](https://atolverderben.itch.io/text-attack) by atolVerderben
 - [le_grand_soir](https://github.com/pbailhache/le_grand_soir) by Bailhache Pierre
+- [ramen](https://github.com/BigJk/ramen) by BigJk
 - [Invaders](https://github.com/Bredgren/invaders) by Bredgren
 - [metal](https://github.com/crgimenes/metal) by Cesar Gimenes
 - [Bluebird of Happiness](http://blockbros.net/bluebird/) by Daigo Sato
