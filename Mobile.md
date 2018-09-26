@@ -34,6 +34,8 @@ gomobile install github.com/hajimehoshi/go-inovation
 
 And you can find go-inovation runs on your Android device.
 
+For iOS, installing is a little complicated. See [the official Wiki page](https://github.com/golang/go/wiki/Mobile).
+
 # How to build an application (`gomobile bind`)
 
 ## Create a package for mobiles
