@@ -1,4 +1,4 @@
-The easiest way is to use [WasmServe](https://github.com/hajimehoshi/wasmserve) with the latest Go.
+The easiest way is to Dave's awesome [wasmgo](https://github.com/dave/wasmgo)
 
 This article introduces a regular way to build an Ebiten app as a WebAssembly port.
 
@@ -7,7 +7,11 @@ This article introduces a regular way to build an Ebiten app as a WebAssembly po
 * Go 1.11
 * Ebiten master branch (1.8.0-alpha.0.XXX) / 2.0.0-alpha
 
-# Option 1. WasmServe
+# Option 1. WasmGo
+
+Upload your package via wasmgo. See https://github.com/dave/wasmgo
+
+# Option 2. WasmServe
 
 ```sh
 go get github.com/hajimehoshi/wasmserve
@@ -17,7 +21,7 @@ wasmserve
 
 Then access `http://localhost:8080/`.
 
-# Option 2. Regular
+# Option 3. Regular
 
 ## Compile your game
 
