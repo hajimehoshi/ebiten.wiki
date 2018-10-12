@@ -420,6 +420,8 @@ const (
 )
 ```
 
+(Note: Some keys like numpad keys are omitted from the above list.)
+
 ## `ebiten.CursorPosition`
 
 ```go
