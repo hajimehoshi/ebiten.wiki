@@ -36,6 +36,7 @@ See https://github.com/hajimehoshi/ebiten/releases
 
 # Documents
 
+* [[Cheat Sheet]]
 * [[Performance Tips]]
 * [[FAQ]]
 * [[Works]]
