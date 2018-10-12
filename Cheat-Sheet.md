@@ -1,5 +1,28 @@
 This cheat sheet describes the essential APIs that are commonly used. For the complete list of the API, see the [GoDoc](https://godoc.org/github.com/hajimehoshi/ebiten).
 
+# Table of Contents
+
+* [`General`](#general)
+  * [`ebiten.Run`](#ebitenrun)
+* [`Graphics`](#graphics)
+  * [`ebiten.Image`](#ebitenimage)
+    * [`ebiten.NewImage`](#ebitennewimage)
+    * [`ebiten.NewImageFromImage`](#ebitennewimagefromimage)
+    * [`(*ebiten.Image).Clear`](#ebitenimageclear)
+    * [`(*ebiten.Image).Fill`](#ebitenimagefill)
+    * [`(*ebiten.Image).Size`](#ebitenimagesize)
+    * [`(*ebiten.Image).DrawImage`](#ebitenimagedrawimage)
+  * [`ebiten.DrawImageOptions`](#ebitendrawimageoptions)
+  * [`ebiten.Filter`](#ebitenfilter)
+  * [`ebiten.GeoM`](#ebitengeom)
+    * [`(*ebiten.GeoM).Translate`](#ebitengeomtranslate)
+    * [`(*ebiten.GeoM).Scale`](#ebitengeomscale)
+    * [`(*ebiten.GeoM).Rotate`](#ebitengeomrotate)
+  * [`ebiten.ColorM`](#ebitencolorm)
+    * [`(*ebiten.ColorM).Scale`](#ebitencolormscale)
+    * [`(*ebiten.ColorM).Translate`](#ebitencolormtranslate)
+    * [`(*ebiten.ColorM).ChangeHSV`](#ebitencolormchangehsv)
+
 # General
 
 ## `ebiten.Run`
