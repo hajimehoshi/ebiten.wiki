@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Installation]]
-- [[Commuity]]
+- [[Community]]
+- [[Cheat Sheet]]
 - [[FAQ]]
 - [[Performance Tips]]
 - [[Works]]
