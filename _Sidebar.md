@@ -1,6 +1,5 @@
 - [[Home]]
 - [[Installation]]
-- [[Community]]
 - [[Cheat Sheet]]
 - [[FAQ]]
 - [[Performance Tips]]
