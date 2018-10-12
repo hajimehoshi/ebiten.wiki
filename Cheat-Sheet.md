@@ -2,9 +2,11 @@ This cheat sheet describes the essential APIs that are commonly used. For the co
 
 # Table of Contents
 
-* [`General`](#general)
+* [General](#general)
   * [`ebiten.Run`](#ebitenrun)
-* [`Graphics`](#graphics)
+  * [`ebiten.IsDrawingSkipped`](#ebitenisdrawingskipped)
+  * [`ebitenutil.DebugPrint`](#ebitenutildebugprint)
+* [Graphics](#graphics)
   * [`ebiten.Image`](#ebitenimage)
     * [`ebiten.NewImage`](#ebitennewimage)
     * [`ebiten.NewImageFromImage`](#ebitennewimagefromimage)
@@ -22,6 +24,12 @@ This cheat sheet describes the essential APIs that are commonly used. For the co
     * [`(*ebiten.ColorM).Scale`](#ebitencolormscale)
     * [`(*ebiten.ColorM).Translate`](#ebitencolormtranslate)
     * [`(*ebiten.ColorM).ChangeHSV`](#ebitencolormchangehsv)
+* [Input](#input)
+  * [`ebiten.IsKeyPressed`](#ebiteniskeypressed)
+  * [`inpututil.IsKeyJustPressed`](#inpututiliskeyjustpressed)
+  * [`ebiten.CursorPosition`](#ebitencursorposition)
+  * [`ebiten.IsMouseButtonPressed`](#ebitenismousebuttonpressed)
+  * [`inpututil.IsMouseButtonJustPressed`](#inpututilismousebuttonjustpressed)
 
 # General
 
@@ -40,6 +48,43 @@ f is not called when the window is in background by default. This setting is con
 `Run` returns error when 1) OpenGL error happens, 2) audio error happens or 3) f returns error. In the case of 3), `Run` returns the same error.
 
 Don't call Run twice or more in one process.
+
+## `ebiten.IsDrawingSkipped`
+
+```go
+func IsDrawingSkipped() bool
+```
+
+`IsDrawingSkipped` returns true if rendering result is not adopted. It is recommended to skip drawing images or screen when `IsDrawingSkipped` is true.
+
+The typical code with `IsDrawingSkipped` is this:
+
+```go
+func update(screen *ebiten.Image) error {
+
+    // Update the state.
+
+    // When IsDrawingSkipped is true, the rendered result is not adopted.
+    // Skip rendering then.
+    if ebiten.IsDrawingSkipped() {
+        return nil
+    }
+
+    // Draw something to the screen.
+
+    return nil
+}
+```
+
+## `ebitenutil.DebugPrint`
+
+```go
+func DebugPrint(image *ebiten.Image, str string) error
+```
+
+DebugPrint draws the string str on the image on left top corner.
+
+DebugPrint always returns nil.
 
 # Graphics
 
@@ -254,3 +299,50 @@ func (c *ColorM) ChangeHSV(hueTheta float64, saturationScale float64, valueScale
 ```
 
 `ChangeHSV` changes HSV (Hue-Saturation-Value) values. `hueTheta` is a radian value to rotate hue. `saturationScale` is a value to scale saturation. `valueScale` is a value to scale value (a.k.a. brightness).
+
+# Input
+
+## `ebiten.IsKeyPressed`
+
+```go
+func IsKeyPressed(key Key) bool
+```
+
+`IsKeyPressed` returns a boolean indicating whether `key` is pressed.
+
+## `inpututil.IsKeyJustPressed`
+
+```go
+func IsKeyJustPressed(key ebiten.Key) bool
+```
+
+(Defined at [`inpututil` package](https://godoc.org/github.com/hajimehoshi/ebiten/inpututil))
+
+`IsKeyJustPressed` returns a boolean value indicating whether the given `key` is pressed just in the current frame.
+
+## `ebiten.CursorPosition`
+
+```go
+func CursorPosition() (x, y int)
+```
+
+`CursorPosition` returns a position of a mouse cursor.
+
+## `ebiten.IsMouseButtonPressed`
+
+```go
+func IsMouseButtonPressed(mouseButton MouseButton) bool
+```
+
+`IsMouseButtonPressed` returns a boolean indicating whether `mouseButton` is pressed.
+
+## `inpututil.IsMouseButtonJustPressed`
+
+```go
+func IsMouseButtonJustPressed(button ebiten.MouseButton) bool
+```
+
+(Defined at [`inpututil` package](https://godoc.org/github.com/hajimehoshi/ebiten/inpututil))
+
+`IsMouseButtonJustPressed` returns a boolean value indicating whether the given mouse button is pressed just in the current frame.
+
