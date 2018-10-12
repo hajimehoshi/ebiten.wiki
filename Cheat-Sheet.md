@@ -82,6 +82,8 @@ func update(screen *ebiten.Image) error {
 func DebugPrint(image *ebiten.Image, str string) error
 ```
 
+(Defined at [`ebitenutil` package](https://godoc.org/github.com/hajimehoshi/ebiten/ebitenutil))
+
 DebugPrint draws the string str on the image on left top corner.
 
 DebugPrint always returns nil.
