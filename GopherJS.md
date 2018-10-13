@@ -31,10 +31,6 @@ The AudioContext was not allowed to start. It must be resume (or created) after 
 
 you can solve this by putting `allow="autoplay"` on the iframe.
 
-# Restrictions
-
-On both Android and iOS, touching is required to start sound. This is the browser's restriction.
-
 # Emulate context-lost
 
 ```
