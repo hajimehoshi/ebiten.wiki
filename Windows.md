@@ -54,6 +54,23 @@ cd %GOPATH%\src\github.com\hajimehoshi\ebiten\examples
 go run -tags=example rotate\main.go
 ```
 
+# Windows Subsystem for Linux
+
+1. Install 'Windows for Subsystem for Linux (https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+2. Install 'Ubuntu' via Windows Store
+
+In the Ubuntu:
+
+1. `apt update` # also `apt upgrade`?
+2. `apt install git mingw`
+3. Install Linux 'Go' via https://golang.org
+
+If you use go modules, that's done! Ebiten will be downloaded automatically if your lib depends on Ebiten.
+
+If you don't, let's go-get:
+
+1. `GO111MODULE=off go get -u github.com/hajimehoshi/ebiten/...`
+
 # Cross Compiling
 
 It is possible to cross-compile Ebiten games for windows, see: [[Cross Compiling]]
