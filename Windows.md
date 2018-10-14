@@ -73,7 +73,8 @@ If you use go modules, that's done! Ebiten will be downloaded automatically if y
 mkdir test
 cd test
 go mod init example.com/m
-GOOS=windows go run -tags=example github.com/hajimehoshi/ebiten/examples/rotate@master
+go get github.com/hajimehoshi/ebiten@master
+GOOS=windows go run -tags=example github.com/hajimehoshi/ebiten/examples/rotate
 ```
 
 If you don't, let's go-get:
