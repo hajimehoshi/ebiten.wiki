@@ -64,7 +64,7 @@ In the Ubuntu:
 1. Set up (add a new user)
 2. `sudo apt update`
 3. `sudo apt upgrade`
-4. `sudo apt install gcc-mingw-w64-x64-w64`
+4. `sudo apt install gcc-mingw-w64-x86-64`
 5. Install Linux 'Go' downloaded from https://golang.org (Linux version is required. The download directory is typically `/mnt/c/Users/(yourname)/Downloads`)
 
 If you use go modules, that's done! Ebiten will be downloaded automatically if your lib depends on Ebiten. For example:
