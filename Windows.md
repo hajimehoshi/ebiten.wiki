@@ -62,9 +62,10 @@ go run -tags=example rotate\main.go
 In the Ubuntu:
 
 1. Set up (add a new user)
-2. `sudo apt update` # also `apt upgrade`?
-3. `sudo apt install git mingw`
-4. Install Linux 'Go' via https://golang.org
+2. `sudo apt update`
+3. `sudo apt upgrade`
+4. `sudo apt install git mingw`
+5. Install Linux 'Go' via https://golang.org
 
 If you use go modules, that's done! Ebiten will be downloaded automatically if your lib depends on Ebiten. For example:
 
