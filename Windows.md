@@ -75,8 +75,8 @@ cd test
 go mod init example.com/m
 
 # When cross-compiling, cgo is disabled by default.
-CGO_ENABLED=1 GOOS=windows go get github.com/hajimehoshi/ebiten@master
-CGO_ENABLED=1 GOOS=windows go run -tags=example github.com/hajimehoshi/ebiten/examples/rotate
+CC=x86_64-w64-mingw32-gcc CGO_ENABLED=1 GOOS=windows go get github.com/hajimehoshi/ebiten@master
+CC=x86_64-w64-mingw32-gcc CGO_ENABLED=1 GOOS=windows go run -tags=example github.com/hajimehoshi/ebiten/examples/rotate
 ```
 
 If you don't, let's go-get:
