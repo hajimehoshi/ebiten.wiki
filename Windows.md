@@ -64,7 +64,7 @@ In the Ubuntu:
 1. Set up (add a new user)
 2. `sudo apt update`
 3. `sudo apt upgrade`
-4. `sudo apt install git mingw`
+4. `sudo apt install mingw-w64`
 5. Install Linux 'Go' via https://golang.org
 
 If you use go modules, that's done! Ebiten will be downloaded automatically if your lib depends on Ebiten. For example:
