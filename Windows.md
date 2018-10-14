@@ -61,15 +61,25 @@ go run -tags=example rotate\main.go
 
 In the Ubuntu:
 
-1. `apt update` # also `apt upgrade`?
-2. `apt install git mingw`
-3. Install Linux 'Go' via https://golang.org
+1. Set up (add a new user)
+2. `sudo apt update` # also `apt upgrade`?
+3. `sudo apt install git mingw`
+4. Install Linux 'Go' via https://golang.org
 
-If you use go modules, that's done! Ebiten will be downloaded automatically if your lib depends on Ebiten.
+If you use go modules, that's done! Ebiten will be downloaded automatically if your lib depends on Ebiten. For example:
+
+```sh
+mkdir test
+cd test
+go mod init example.com/m
+GOOS=windows go run -tags=example github.com/hajimehoshi/ebiten/examples/rotate@master
+```
 
 If you don't, let's go-get:
 
-1. `GO111MODULE=off go get -u github.com/hajimehoshi/ebiten/...`
+```sh
+GO111MODULE=off go get -u github.com/hajimehoshi/ebiten/...
+```
 
 # Cross Compiling
 
