@@ -64,7 +64,7 @@ In the Ubuntu:
 1. Set up (add a new user)
 2. `sudo apt update`
 3. `sudo apt upgrade`
-4. `sudo apt install mingw-w64`
+4. `sudo apt install mingw-w64` # `sudo apt install gcc` is also required?
 5. Install Linux 'Go' downloaded from https://golang.org (Linux version is required. The download directory is typically `/mnt/c/Users/(yourname)/Downloads`)
 
 If you use go modules, that's done! Ebiten will be downloaded automatically if your lib depends on Ebiten. For example:
@@ -73,7 +73,7 @@ If you use go modules, that's done! Ebiten will be downloaded automatically if y
 mkdir test
 cd test
 go mod init example.com/m
-go get github.com/hajimehoshi/ebiten@master
+GOOS=windows go get github.com/hajimehoshi/ebiten@master
 GOOS=windows go run -tags=example github.com/hajimehoshi/ebiten/examples/rotate
 ```
 
