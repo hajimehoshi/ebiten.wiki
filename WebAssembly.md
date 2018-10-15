@@ -57,4 +57,4 @@ WebAssembly.instantiateStreaming(fetch("yourgame.wasm"), go.importObject).then(r
 </script>
 ```
 
-TBD
+Then open the HTML (you might need local HTTP server).
