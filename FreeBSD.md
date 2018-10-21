@@ -17,19 +17,19 @@ export LIBRARY_PATH=/usr/local/lib:${LIBRARY_PATH}
 Install Go via `pkg` command or [the official site](https://golang.org/). 
 
 ```
-$ pkg install go1.11
+pkg install go1.11
 ```
 
 Git is required.
 
 ```
-$ pkg install git
+pkg install git
 ```
 
 OpenAL is required for Ebiten's audio package. Note that the `openal` package is pretty old and doesn't work. Install `openal-soft` instead.
 
 ```
-$ pkg install openal-soft
+pkg install openal-soft
 ```
 
 That's it!
