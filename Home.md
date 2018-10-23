@@ -42,6 +42,9 @@ See https://github.com/hajimehoshi/ebiten/releases
 * [[Works]]
 * [[Packages]]
 
+# Setup
+Ebiten uses github.com/go-gl/glfw and as such requires some setup to use opengl. See [Installation Steps](https://github.com/go-gl/glfw/blob/master/README.md#installation) for go-gl/glfw
+
 # Tutorials
 
 **Feel free to add your tutorial! :-)**
