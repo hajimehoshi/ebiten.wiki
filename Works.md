@@ -31,6 +31,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [OS War](https://github.com/hasokon/oswar) by Kentaro Iwata
 - [zbubble](https://github.com/kostspielig/zbubble) by kostspielig
 - [goinvader](https://github.com/LuccaPrado/goinvader) by Lucca Prado
+- [A Classic Poker Game](https://github.com/Loowootoo/lopoker) by Loowootoo
 - [geMooBoi](https://github.com/MartiGJ/geMooBoi) by Martí Guasch
 - [Wired Logic](https://github.com/martinkirsche/wired-logic) by Martin Kirsche
 - [Conway's Game of Life](https://github.com/martinlindhe/gol) by Martin Lindhe
