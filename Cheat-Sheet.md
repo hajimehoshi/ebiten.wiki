@@ -13,6 +13,7 @@ This cheat sheet describes the essential APIs that are commonly used. For the co
     * [`(*ebiten.Image).Clear`](#ebitenimageclear)
     * [`(*ebiten.Image).Fill`](#ebitenimagefill)
     * [`(*ebiten.Image).Size`](#ebitenimagesize)
+    * [`(*ebiten.Image).SubImage`](#ebitenimagesubimage)
     * [`(*ebiten.Image).DrawImage`](#ebitenimagedrawimage)
   * [`ebiten.DrawImageOptions`](#ebitendrawimageoptions)
   * [`ebiten.Filter`](#ebitenfilter)
@@ -150,6 +151,22 @@ func (i *Image) Size() (width, height int)
 
 `Size` returns the size of the image.
 
+### `(*ebiten.Image).SubImage`
+
+(This function was introduced at Ebiten 1.9.0-alpha)
+
+```go
+func (i *Image) SubImage(r image.Rectangle) image.Image
+```
+
+`SubImage` returns an image representing the portion of the image p visible through r. The returned value shares pixels with the original image.
+
+The returned value is always `*ebiten.Image`.
+
+If the image is disposed, SubImage returns nil.
+
+In the current Ebiten implementation, `SubImage` is available only as a rendering source.
+
 ### `(*ebiten.Image).DrawImage`
 
 ```go
@@ -185,6 +202,8 @@ For more performance tips, see [[Performance Tips]].
 
 ```go
 type DrawImageOptions struct {
+    // (This is deprecated as of 1.9.0-alpha. Use (*Image).SubImage instead if you use Ebiten 1.9.0-alpha or later.)
+    //
     // SourceRect is the region of the source image to draw.
     // If SourceRect is nil, whole image is used.
     SourceRect *image.Rectangle
