@@ -153,11 +153,11 @@ func (i *Image) Size() (width, height int)
 
 ### `(*ebiten.Image).SubImage`
 
-(This function was introduced at Ebiten 1.9.0-alpha)
-
 ```go
 func (i *Image) SubImage(r image.Rectangle) image.Image
 ```
+
+(This function was introduced at Ebiten 1.9.0-alpha)
 
 `SubImage` returns an image representing the portion of the image p visible through r. The returned value shares pixels with the original image.
 
