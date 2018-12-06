@@ -4,7 +4,7 @@ This article introduces a regular way to build an Ebiten app as a WebAssembly po
 
 # Requirements
 
-* Go 1.11 or newer
+* Go 1.11 or later
 * Ebiten 1.8.0 or later
 
 # Option 1. WasmGo
