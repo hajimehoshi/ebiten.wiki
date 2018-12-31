@@ -27,6 +27,8 @@ scoop install git
 
 ## Install C compiler
 
+**This step is no longer required as of 1.9.**
+
 A C compiler is also required before `go get`. There are some options.
 
 ### Option 1. MinGW official
