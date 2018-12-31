@@ -1,3 +1,12 @@
+**As of 1.9, MinGW is no longer required. Just the below command should work:**
+
+```sh
+GOOS=windows GOARCH=amd64 go build path/to/yourgame
+```
+
+
+# Using MinGW
+
 **If you wish to cross compile from a Linux system to Windows you can quite easily do so.**
 
 Start by installing sys/windows from the standard library:
