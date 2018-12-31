@@ -1,9 +1,10 @@
-**As of 1.9, MinGW is no longer required. Just the below command should work:**
+**As of 1.9, MinGW is no longer required. Just the below command should work anywhere:**
 
 ```sh
-GOOS=windows GOARCH=amd64 go build path/to/yourgame
+GOOS=windows GOARCH=amd64 go build path/to/yourgame # or GOARCH=386
 ```
 
+For Ebiten 1.8 or before, see the below instruction.
 
 # Using MinGW
 
