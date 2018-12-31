@@ -1,8 +1,6 @@
 See [[installation]].
 
-Compilation requires a C compiler like GCC to compile third party libraries used by Ebiten. You would need C compiler like [MinGW](http://www.mingw.org/) on Windows. Visual Studio is not tested.
-
-Ebiten is also tested on [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10). Don't forget to install MinGW and add `GOOS=windows` when building.
+Ebiten is also tested on [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
 # How to install
 
@@ -29,7 +27,7 @@ scoop install git
 
 **This step is no longer required as of 1.9.**
 
-A C compiler is also required before `go get`. There are some options.
+For Ebiten 1.8 and before, compilation requires a C compiler like GCC to compile third party libraries used by Ebiten. You would need C compiler like [MinGW](http://www.mingw.org/) on Windows. Visual Studio is not tested.
 
 ### Option 1. MinGW official
 
