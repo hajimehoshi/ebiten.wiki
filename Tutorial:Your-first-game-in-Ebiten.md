@@ -8,7 +8,7 @@ Ebiten is a cross-platform library, which means you can run Ebiten on these plat
 
 * Desktop: Windows, macOS, Linux, FreeBSD
 * Mobile: Android, iOS
-* Web browser: Chrome and Firefox (powered by GopherJS)
+* Web browser: Chrome, Firefox, Safari and Edge (powered by GopherJS and WebAssembly)
 
 There're already [some examples available on the website](https://hajimehoshi.github.io/ebiten/#examples), and you can also found the [documentation of Ebiten by clicking here](https://godoc.org/github.com/hajimehoshi/ebiten).
 
@@ -17,7 +17,7 @@ There're already [some examples available on the website](https://hajimehoshi.gi
 Before we get started, you would need to `go get` the Ebiten package:
 
 ```bash
-:; go get github.com/hajimehoshi/ebiten/...
+go get github.com/hajimehoshi/ebiten/...
 ```
 
 # Write your first game with Ebiten
@@ -102,7 +102,7 @@ func main() {
 Your first game with Ebiten written in Go is quietly done! Now execute it though the following command in your terminal.
 
 ```bash
-:; go run ./main.go
+go run ./main.go
 ```
 
 And you can see the result.
