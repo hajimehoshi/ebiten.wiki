@@ -6,13 +6,13 @@ One drawing function like `DrawImage` or `Fill` is usually treated as one (inter
 
 * All the functions are `DrawImage`
 * All the render targets are same (`A` in `A.DrawImage(B, op)`)
-* All the render sources are same (`B` in `A.DrawImage(B, op)`)
-  * This is not a strong request since different images might share a same inner OpenGL texture in high possibility. This is not 100%, so using the same render source is safer.
 * All the `ColorM` are same, or all the `ColorM` have only 'scale' operations 
 * All the composite modes are same
 * All the filter values are same
 
-examples/sprites is a good example to draw > 10000 sprites with one draw command.
+Even when all the above conditions are satisfied, multiple draw commands can be used in really rare cases. Ebiten images usually share an internal automatic texture atlas, but when you consume the atlas, or you create a huge image, those images cannot be on the same texture atlas. In this case, draw commands are separated.
+
+examples/sprites is a good example to draw > 10000 sprites with one (or a few) draw command(s).
 
 # Avoid changing render sources' pixels
 
