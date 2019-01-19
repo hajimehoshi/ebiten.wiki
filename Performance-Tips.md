@@ -10,7 +10,7 @@ One drawing function like `DrawImage` or `Fill` is usually treated as one (inter
 * All the composite modes are same
 * All the filter values are same
 
-Even when all the above conditions are satisfied, multiple draw commands can be used in really rare cases. Ebiten images usually share an internal automatic texture atlas, but when you consume the atlas, or you create a huge image, those images cannot be on the same texture atlas. In this case, draw commands are separated.
+Even when all the above conditions are satisfied, multiple draw commands can be used in really rare cases. Ebiten images usually share an internal automatic texture atlas, but when you consume the atlas, or you create a huge image, those images cannot be on the same texture atlas. In this case, draw commands are separated. The texture atlas size is 4096x4096 so far.
 
 examples/sprites is a good example to draw > 10000 sprites with one (or a few) draw command(s).
 
