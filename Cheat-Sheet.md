@@ -183,13 +183,6 @@ For drawing, the pixels of the argument image at the time of this call is adopte
 
 When the given image is as same as `i`, DrawImage panics.
 
-`DrawImage` works more efficiently as batches when the successive calls of DrawImages satisfies the below conditions:
-
-* All render targets are same (`A` in `A.DrawImage(B, op)`)
-* All ColorM values are same, or all the ColorM have only 'scale' operations
-* All CompositeMode values are same
-* All Filter values are same
-
 For more performance tips, see [[Performance Tips]].
 
 `DrawImage` always returns nil.
