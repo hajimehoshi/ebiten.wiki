@@ -7,7 +7,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [ramen](https://github.com/BigJk/ramen) by BigJk
 - [Invaders](https://github.com/Bredgren/invaders) by Bredgren
 - [metal](https://github.com/crgimenes/metal) by Cesar Gimenes
-- [Bear's Restaurant](https://daigostudio.com/bearsrestaurant/en/) by Daigo Sato
+- [Bear's Restaurant](https://daigostudio.com/bearsrestaurant/) by Daigo Sato
 - [Bluebird of Happiness](http://blockbros.net/bluebird/) by Daigo Sato
 - [Clock of Atonement](http://blockbros.net/tsugunai/) by Daigo Sato
 - [Yuripple Making](https://github.com/ei1chi/yuripple-making) by ei1chi
