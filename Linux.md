@@ -32,3 +32,9 @@ To get the required dependencies, run this command:
 ```sh
 $ sudo eopkg install libglu-devel libx11-devel libxrandr-devel libxinerama-devel libxcursor-devel libxi-devel alsa-lib-devel 
 ```
+
+# Arch Linux Family
+To get the required dependencies, run this command:
+```sh
+$ sudo pacman -S mesa libxrandr libxcursor libxinerama libxi
+```
