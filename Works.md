@@ -5,6 +5,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Text @ttack](https://atolverderben.itch.io/text-attack) by atolVerderben
 - [le_grand_soir](https://github.com/pbailhache/le_grand_soir) by Bailhache Pierre
 - [ramen](https://github.com/BigJk/ramen) by BigJk
+- [tetris-ai](https://github.com/ozhi/tetris-ai) by Bozhin Katsarski
 - [Invaders](https://github.com/Bredgren/invaders) by Bredgren
 - [metal](https://github.com/crgimenes/metal) by Cesar Gimenes
 - [Bear's Restaurant](https://daigostudio.com/bearsrestaurant/) by Daigo Sato
