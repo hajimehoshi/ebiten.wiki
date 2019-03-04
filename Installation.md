@@ -58,5 +58,5 @@ go run -tags=example ./examples/rotate
 mkdir test
 go mod init example.com/m
 go get github.com/hajimehoshi/ebiten
-go run -tags=example github.com/hajimehoshi/ebiten/rotate/main.go
+go run -tags=example github.com/hajimehoshi/ebiten/rotate
 ```
