@@ -11,6 +11,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Bear's Restaurant](https://daigostudio.com/bearsrestaurant/) by Daigo Sato
 - [Bluebird of Happiness](http://blockbros.net/bluebird/) by Daigo Sato
 - [Clock of Atonement](http://blockbros.net/tsugunai/) by Daigo Sato
+- [spaceshooter](https://github.com/FriendlyUser/spaceshooter) by David Li
 - [Yuripple Making](https://github.com/ei1chi/yuripple-making) by ei1chi
 - [TANKS!](https://github.com/explodes/tanks) by Evan Leis
 - [apple2-go](https://github.com/freewilll/apple2-go) by freewill
