@@ -4,7 +4,6 @@ Welcome to the Ebiten wiki!
 
 # Platforms
 
-- [[Installation]] (common instruction)
 - [[Windows]]
 - [[macOS]]
 - [[Linux]]
