@@ -1,13 +1,10 @@
-Welcome to the Ebiten wiki!
+**Now we are moving the articles to https://ebiten.org.**
 
-**Contributions are welcome!**
+**Contributions to https://github.com/ebiten/ebiten.org are welcome!**
 
 # Platforms
 
-- [[Windows]]
-- [[macOS]]
-- [[Linux]]
-  - [[PocketCHIP]] (experimental)
+- [[PocketCHIP]] (experimental)
 - [[FreeBSD]]
 - Web Browsers
   - [[GopherJS]]
