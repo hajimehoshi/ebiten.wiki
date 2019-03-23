@@ -5,7 +5,6 @@
 # Platforms
 
 - [[PocketCHIP]] (experimental)
-- [[FreeBSD]]
 - Web Browsers
   - [[GopherJS]]
   - [[WebAssembly]]
