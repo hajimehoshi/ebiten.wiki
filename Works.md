@@ -7,6 +7,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [ramen](https://github.com/BigJk/ramen) by BigJk
 - [tetris-ai](https://github.com/ozhi/tetris-ai) by Bozhin Katsarski
 - [Invaders](https://github.com/Bredgren/invaders) by Bredgren
+- [go-chess](https://github.com/cam-a/go-chess) by Cameron
 - [metal](https://github.com/crgimenes/metal) by Cesar Gimenes
 - [Bear's Restaurant](https://daigostudio.com/bearsrestaurant/) by Daigo Sato
 - [Bluebird of Happiness](http://blockbros.net/bluebird/) by Daigo Sato
@@ -14,6 +15,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [flappy-nn](https://github.com/dmarkham/flappy-nn) by Dan Markham
 - [spaceshooter](https://github.com/FriendlyUser/spaceshooter) by David Li
 - [Yuripple Making](https://github.com/ei1chi/yuripple-making) by ei1chi
+- [raycaster-go](https://github.com/harbdog/raycaster-go) by Eric H
 - [TANKS!](https://github.com/explodes/tanks) by Evan Leis
 - [apple2-go](https://github.com/freewilll/apple2-go) by freewill
 - [Tello Drone Control](https://github.com/socketbind/drone-control) by Gabriel Miklós
