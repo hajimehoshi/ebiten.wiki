@@ -46,6 +46,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [GoGo](https://github.com/harraps/GoGo) by Olivier Schyns
 - [Maze](https://github.com/peterhellberg/maze) by Peter Hellberg
 - [Plasma](https://github.com/peterhellberg/plasma) by Peter Hellberg
+- [Super Nintendo Mode 7 demo](https://github.com/bquenin/mode7) by qube
 - [Geometry Jumper](https://github.com/ranchblt/geometry-jumper) by Ranch BLT
 - [Nana](https://github.com/Ruenzuo/nana) by Renzo
 - [DCPU](https://github.com/robertsdionne/dcpu) by Robert Dionne
