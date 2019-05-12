@@ -14,6 +14,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [Clock of Atonement](http://blockbros.net/tsugunai/) by Daigo Sato
 - [flappy-nn](https://github.com/dmarkham/flappy-nn) by Dan Markham
 - [spaceshooter](https://github.com/FriendlyUser/spaceshooter) by David Li
+- [Go TicTacToe](https://github.com/DrunkenPoney/go-tictactoe) by DrunkenPoney
 - [Yuripple Making](https://github.com/ei1chi/yuripple-making) by ei1chi
 - [raycaster-go](https://github.com/harbdog/raycaster-go) by Eric H
 - [TANKS!](https://github.com/explodes/tanks) by Evan Leis
