@@ -8,9 +8,6 @@
 - Web Browsers
   - [[GopherJS]]
   - [[WebAssembly]]
-- [Mobile](https://ebiten.org/mobile.html)
-  - Android
-  - iOS
 
 # Packages
 
