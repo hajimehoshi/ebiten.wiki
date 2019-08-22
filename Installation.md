@@ -1,1 +1,0 @@
-See https://ebiten.org/install.html.
