@@ -2,6 +2,5 @@
 - [[Installation]]
 - [[Cheat Sheet]]
 - [[FAQ]]
-- [[Performance Tips]]
 - [[Works]]
 - [[Packages]]
