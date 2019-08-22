@@ -1,6 +1,5 @@
 - [[Home]]
 - [[Installation]]
-- [[Cheat Sheet]]
 - [[FAQ]]
 - [[Works]]
 - [[Packages]]
