@@ -1,4 +1,3 @@
 - [[Home]]
-- [[FAQ]]
 - [[Works]]
 - [[Packages]]
