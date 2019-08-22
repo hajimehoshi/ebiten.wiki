@@ -1,5 +1,4 @@
 - [[Home]]
-- [[Installation]]
 - [[FAQ]]
 - [[Works]]
 - [[Packages]]
