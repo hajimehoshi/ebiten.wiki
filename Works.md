@@ -3,6 +3,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [protozoa](https://github.com/Zebbeni/protozoa) by Andrew Albers
 - [Spaloosh!](https://github.com/atolVerderben/Spaloosh) by atolVerderben
 - [Text @ttack](https://atolverderben.itch.io/text-attack) by atolVerderben
+- [Planet Command](https://atolverderben.itch.io/planet-command) by atolVerderben
 - [le_grand_soir](https://github.com/pbailhache/le_grand_soir) by Bailhache Pierre
 - [ramen](https://github.com/BigJk/ramen) by BigJk
 - [tetris-ai](https://github.com/ozhi/tetris-ai) by Bozhin Katsarski
