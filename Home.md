@@ -5,9 +5,6 @@
 # Platforms
 
 - [[PocketCHIP]] (experimental)
-- Web Browsers
-  - [[GopherJS]]
-  - [[WebAssembly]]
 
 # Packages
 
