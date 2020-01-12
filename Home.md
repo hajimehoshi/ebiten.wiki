@@ -1,5 +1,7 @@
 # Now we are moving the articles to https://ebiten.org. Contributions to https://github.com/ebiten/ebiten.org are welcome!
 
+***
+
 # Platforms
 
 - [[PocketCHIP]] (experimental)
