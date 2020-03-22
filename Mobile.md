@@ -1,4 +1,4 @@
-# This document is deprecated. See https://ebiten.org/mobile.html
+# This document is deprecated. See https://ebiten.org/documents/mobile.html
 
 ***
 
