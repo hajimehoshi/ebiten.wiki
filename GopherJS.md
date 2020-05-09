@@ -1,0 +1,1 @@
+See https://ebiten.org/documents/gopherjs.html
