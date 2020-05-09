@@ -1,1 +1,1 @@
-## 123
+See https://ebiten.org/documents/webassembly.html
