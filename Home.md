@@ -28,7 +28,7 @@ See https://github.com/hajimehoshi/ebiten/releases
 
 # Tutorials
 
-**Feel free to add your tutorial! :-)**
+**CAUTION: These tutorials are not updated recently. See [ebiten.org](https://ebiten.org) for the latest information**
 
 1. [[Tutorial:Your-first-game-in-Ebiten]]
 
