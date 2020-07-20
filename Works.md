@@ -55,6 +55,7 @@ The list of works that use Ebiten (author names' alphabetical order). Feel free 
 - [DCPU](https://github.com/robertsdionne/dcpu) by Robert Dionne
 - [Go-fire](https://github.com/ryosama/go-fire) by ryosama
 - [GameOfLife](https://github.com/Segmev/GameOfLife) by Segmev
+- [Give Up The Dupe](https://store.steampowered.com/app/1163470/Give_Up_The_Dupe/) by SilbinaryWolf
 - [gogosnek](https://github.com/mckinnsb/gogosnek) by Stew Mckinney
 - [pacman](https://github.com/skatiyar/pacman) by Suyash Katiyar
 - [Action Chess](https://windo.itch.io/action-chess) by windo
