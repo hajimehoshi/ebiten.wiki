@@ -26,26 +26,6 @@ See https://github.com/hajimehoshi/ebiten/releases
 
 * [[Works]]
 
-# Tutorials
-
-**CAUTION: These tutorials are not updated recently. See [ebiten.org](https://ebiten.org) for the latest information**
-
-1. [[Tutorial:Your-first-game-in-Ebiten]]
-
-    _A simple "Hello, world!" example._
-
-2. [[Tutorial:Screen,-colors-and-squares]]
-
-    _Create some squares and paint your screen with the colors!_
-
-3. [[Tutorial:Handle-user-inputs]]
-
-   _See how to handles the keyboard, mouse and the gamepad inputs._
-
-4. [[Tutorial:Playing-Sounds]]
-
-   _See how easy it is to set up sounds in your program._
-
 # Slides
 
 - ["Ebiten" at golang.tokyo #8 on 2017-08-28](https://docs.google.com/presentation/d/e/2PACX-1vSvgV6cyIheAXX0r8dBSyLbUoI4k44TgXfLgxPlWSkXnXqkyEOHTwrVea3lvwUr9ZhZ7v6nU8UwVsGX/pub?start=false&loop=false&delayms=3000&slide=id.p)
