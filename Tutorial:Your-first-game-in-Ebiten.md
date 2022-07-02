@@ -1,3 +1,5 @@
+# Now we are moving the articles to https://ebiten.org. Contributions to https://github.com/ebiten/ebiten.org are welcome!
+
 # What is Ebiten?
 
 [Ebiten (海老天)](https://github.com/hajimehoshi/ebiten) is a game library written in Go, and you might be wondering what is "海老天". It's actually shrimp of Tempura (≒ fried shrimp) in Japanese 🍤.
