@@ -2,10 +2,6 @@
 
 ***
 
-# Platforms
-
-- [[PocketCHIP]] (experimental)
-
 # Packages
 
 - [ebiten](https://godoc.org/github.com/hajimehoshi/ebiten)
