@@ -1,1 +1,1 @@
-See https://ebiten.org/documents/gopherjs.html
+See https://ebitengine.org/en/documents/gopherjs.html
