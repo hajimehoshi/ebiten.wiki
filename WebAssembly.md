@@ -1,1 +1,1 @@
-See https://ebiten.org/documents/webassembly.html
+See https://ebitengine.org/en/documents/webassembly.html
