@@ -1,4 +1,4 @@
-# Now we are moving the articles to https://ebiten.org. Contributions to https://github.com/ebiten/ebiten.org are welcome!
+# Now we are moving the articles to https://ebitengine.org. Contributions to https://github.com/ebitengine/ebitengine.org are welcome!
 
 ***
 
